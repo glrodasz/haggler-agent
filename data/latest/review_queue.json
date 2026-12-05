@@ -1,1 +1,332 @@
-[]
+[
+  {
+    "current": {
+      "adapter_id": "apple_marketing",
+      "amount": "9.99",
+      "billing_period": "month",
+      "channel": "web",
+      "confidence": 0.9,
+      "content_hash": "00679568d6a0231f",
+      "country": "DE",
+      "currency": "EUR",
+      "evidence_snippet": "Hol dir Apple TV für nur 9,99 € pro Monat nach Ablauf des kostenlosen 7‑tägigen Probeabos. Und teile Apple TV mit deiner Familie.",
+      "extraction": "parser",
+      "flags": [
+        "apple_billing",
+        "big_change"
+      ],
+      "monthly_equiv": "9.99",
+      "monthly_eur": "9.9900",
+      "obs_key": "apple_tv:standard:DE:web:month",
+      "observed_at": "2026-12-03T03:23:05.118128Z",
+      "plan_id": "standard",
+      "plan_label_raw": "Apple TV",
+      "reused": false,
+      "service_id": "apple_tv",
+      "source_kind": "official",
+      "source_url": "https://www.apple.com/de/apple-tv/",
+      "status": "quarantined",
+      "vat_included": true
+    },
+    "obs_key": "apple_tv:standard:DE:web:month",
+    "previous": {
+      "adapter_id": "apple_marketing",
+      "amount": "4.99",
+      "billing_period": "month",
+      "channel": "web",
+      "confidence": 0.9,
+      "country": "DE",
+      "currency": "EUR",
+      "extraction": "parser",
+      "first_seen": "2026-10-15",
+      "flags": [
+        "apple_billing"
+      ],
+      "last_changed": "2026-11-24",
+      "monthly_equiv": "4.99",
+      "obs_key": "apple_tv:standard:DE:web:month",
+      "plan_id": "standard",
+      "plan_label_raw": "Apple TV",
+      "service_id": "apple_tv",
+      "source_kind": "official",
+      "source_url": "https://www.apple.com/de/apple-tv/",
+      "status": "accepted",
+      "vat_included": true
+    },
+    "rule": "big_change",
+    "rules": [
+      "big_change"
+    ]
+  },
+  {
+    "current": {
+      "adapter_id": "apple_marketing",
+      "amount": "34.99",
+      "billing_period": "month",
+      "channel": "web",
+      "confidence": 0.9,
+      "content_hash": "70ded01290903727",
+      "country": "PL",
+      "currency": "PLN",
+      "evidence_snippet": "Apple TV za jedyne 34,99 zł miesięcznie po bezpłatnym 7-dniowym okresie próbnym. Podziel się Apple TV z rodziną",
+      "extraction": "parser",
+      "flags": [
+        "apple_billing",
+        "big_change"
+      ],
+      "monthly_equiv": "34.99",
+      "monthly_eur": "7.9113",
+      "obs_key": "apple_tv:standard:PL:web:month",
+      "observed_at": "2026-12-03T03:23:01.863647Z",
+      "plan_id": "standard",
+      "plan_label_raw": "Apple TV",
+      "reused": false,
+      "service_id": "apple_tv",
+      "source_kind": "official",
+      "source_url": "https://www.apple.com/pl/apple-tv/",
+      "status": "quarantined",
+      "vat_included": true
+    },
+    "obs_key": "apple_tv:standard:PL:web:month",
+    "previous": {
+      "adapter_id": "apple_marketing",
+      "amount": "16.99",
+      "billing_period": "month",
+      "channel": "web",
+      "confidence": 0.9,
+      "country": "PL",
+      "currency": "PLN",
+      "extraction": "parser",
+      "first_seen": "2026-10-15",
+      "flags": [
+        "apple_billing"
+      ],
+      "last_changed": "2026-11-24",
+      "monthly_equiv": "16.99",
+      "obs_key": "apple_tv:standard:PL:web:month",
+      "plan_id": "standard",
+      "plan_label_raw": "Apple TV",
+      "service_id": "apple_tv",
+      "source_kind": "official",
+      "source_url": "https://www.apple.com/pl/apple-tv/",
+      "status": "accepted",
+      "vat_included": true
+    },
+    "rule": "big_change",
+    "rules": [
+      "big_change"
+    ]
+  },
+  {
+    "current": {
+      "adapter_id": "apple_marketing",
+      "amount": "9.99",
+      "billing_period": "month",
+      "channel": "web",
+      "confidence": 0.9,
+      "content_hash": "f90abbd9ec8333b8",
+      "country": "PT",
+      "currency": "EUR",
+      "evidence_snippet": "Apple TV por apenas 9,99 € por mês após o período experimental de 7 dias. E partilhe a Apple TV com a sua família.",
+      "extraction": "parser",
+      "flags": [
+        "apple_billing",
+        "big_change"
+      ],
+      "monthly_equiv": "9.99",
+      "monthly_eur": "9.9900",
+      "obs_key": "apple_tv:standard:PT:web:month",
+      "observed_at": "2026-12-03T03:23:17.049871Z",
+      "plan_id": "standard",
+      "plan_label_raw": "Apple TV",
+      "reused": false,
+      "service_id": "apple_tv",
+      "source_kind": "official",
+      "source_url": "https://www.apple.com/pt/apple-tv/",
+      "status": "quarantined",
+      "vat_included": true
+    },
+    "obs_key": "apple_tv:standard:PT:web:month",
+    "previous": {
+      "adapter_id": "apple_marketing",
+      "amount": "4.99",
+      "billing_period": "month",
+      "channel": "web",
+      "confidence": 0.9,
+      "country": "PT",
+      "currency": "EUR",
+      "extraction": "parser",
+      "first_seen": "2026-10-15",
+      "flags": [
+        "apple_billing"
+      ],
+      "last_changed": "2026-11-24",
+      "monthly_equiv": "4.99",
+      "obs_key": "apple_tv:standard:PT:web:month",
+      "plan_id": "standard",
+      "plan_label_raw": "Apple TV",
+      "service_id": "apple_tv",
+      "source_kind": "official",
+      "source_url": "https://www.apple.com/pt/apple-tv/",
+      "status": "accepted",
+      "vat_included": true
+    },
+    "rule": "big_change",
+    "rules": [
+      "big_change"
+    ]
+  },
+  {
+    "current": {
+      "adapter_id": "apple_marketing",
+      "amount": "119",
+      "billing_period": "month",
+      "channel": "web",
+      "confidence": 0.9,
+      "content_hash": "18e2178febdc05b7",
+      "country": "SE",
+      "currency": "SEK",
+      "evidence_snippet": "Få Apple TV för bara 119 kr per månad efter en kostnadsfri provperiod på sju dagar. Och dela Apple TV med familjen.",
+      "extraction": "parser",
+      "flags": [
+        "apple_billing",
+        "big_change"
+      ],
+      "monthly_equiv": "119.00",
+      "monthly_eur": "10.5985",
+      "obs_key": "apple_tv:standard:SE:web:month",
+      "observed_at": "2026-12-03T03:22:40.832155Z",
+      "plan_id": "standard",
+      "plan_label_raw": "Apple TV",
+      "reused": false,
+      "service_id": "apple_tv",
+      "source_kind": "official",
+      "source_url": "https://www.apple.com/se/apple-tv/",
+      "status": "quarantined",
+      "vat_included": true
+    },
+    "obs_key": "apple_tv:standard:SE:web:month",
+    "previous": {
+      "adapter_id": "apple_marketing",
+      "amount": "59",
+      "billing_period": "month",
+      "channel": "web",
+      "confidence": 0.9,
+      "country": "SE",
+      "currency": "SEK",
+      "extraction": "parser",
+      "first_seen": "2026-10-15",
+      "flags": [
+        "apple_billing"
+      ],
+      "last_changed": "2026-11-24",
+      "monthly_equiv": "59.00",
+      "obs_key": "apple_tv:standard:SE:web:month",
+      "plan_id": "standard",
+      "plan_label_raw": "Apple TV",
+      "service_id": "apple_tv",
+      "source_kind": "official",
+      "source_url": "https://www.apple.com/se/apple-tv/",
+      "status": "accepted",
+      "vat_included": true
+    },
+    "rule": "big_change",
+    "rules": [
+      "big_change"
+    ]
+  },
+  {
+    "current": {
+      "adapter_id": "apple_marketing",
+      "amount": "14.99",
+      "billing_period": "month",
+      "channel": "web",
+      "confidence": 0.9,
+      "content_hash": "05ea38136ccef148",
+      "country": "US",
+      "currency": "USD",
+      "evidence_snippet": "Get Apple TV for just $14.99 per month after a free 7-day trial. And share Apple TV with your family.",
+      "extraction": "parser",
+      "flags": [
+        "apple_billing",
+        "big_change"
+      ],
+      "monthly_equiv": "14.99",
+      "monthly_eur": "13.8080",
+      "obs_key": "apple_tv:standard:US:web:month",
+      "observed_at": "2026-12-03T03:24:16.882835Z",
+      "plan_id": "standard",
+      "plan_label_raw": "Apple TV",
+      "reused": false,
+      "service_id": "apple_tv",
+      "source_kind": "official",
+      "source_url": "https://www.apple.com/apple-tv/",
+      "status": "quarantined",
+      "vat_included": false
+    },
+    "obs_key": "apple_tv:standard:US:web:month",
+    "previous": {
+      "adapter_id": "apple_marketing",
+      "amount": "6.99",
+      "billing_period": "month",
+      "channel": "web",
+      "confidence": 0.9,
+      "country": "US",
+      "currency": "USD",
+      "extraction": "parser",
+      "first_seen": "2026-10-15",
+      "flags": [
+        "apple_billing"
+      ],
+      "last_changed": "2026-11-22",
+      "monthly_equiv": "6.99",
+      "obs_key": "apple_tv:standard:US:web:month",
+      "plan_id": "standard",
+      "plan_label_raw": "Apple TV",
+      "service_id": "apple_tv",
+      "source_kind": "official",
+      "source_url": "https://www.apple.com/apple-tv/",
+      "status": "accepted",
+      "vat_included": false
+    },
+    "rule": "big_change",
+    "rules": [
+      "big_change"
+    ]
+  },
+  {
+    "current": {
+      "adapter_id": "spotify_premium",
+      "amount": "1390",
+      "billing_period": "year",
+      "channel": "web",
+      "confidence": 0.7,
+      "content_hash": "a62318de6ce8d014",
+      "country": "IN",
+      "currency": "INR",
+      "evidence_snippet": "Premium\nStandard\nPay once in advance, top up when you want. Does not auto-renew.\n₹1,390 for 1 year",
+      "extraction": "llm",
+      "flags": [
+        "llm_new_key"
+      ],
+      "monthly_equiv": "115.83",
+      "monthly_eur": "1.1474",
+      "obs_key": "spotify:individual:IN:web:year",
+      "observed_at": "2026-12-03T03:49:21.821091Z",
+      "plan_id": "individual",
+      "plan_label_raw": "Premium Standard",
+      "reused": false,
+      "service_id": "spotify",
+      "source_kind": "official",
+      "source_url": "https://www.spotify.com/in-en/premium/",
+      "status": "quarantined",
+      "vat_included": true
+    },
+    "obs_key": "spotify:individual:IN:web:year",
+    "previous": null,
+    "rule": "llm_new_key",
+    "rules": [
+      "llm_new_key"
+    ]
+  }
+]

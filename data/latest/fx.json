@@ -1,121 +1,121 @@
 {
-  "as_of": "2026-11-26",
+  "as_of": "2026-12-03",
   "base": "EUR",
   "rates": {
     "ADA": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "ADA",
-      "per_eur": "7.5286",
+      "per_eur": "7.5716",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "AED": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "AED",
-      "per_eur": "4.0208",
+      "per_eur": "3.998",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "AFN": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "AFN",
-      "per_eur": "72.826",
+      "per_eur": "73.389",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "ALL": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "ALL",
-      "per_eur": "89.76",
+      "per_eur": "89.77",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "AMD": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "AMD",
-      "per_eur": "394.75",
+      "per_eur": "391.93",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "ANG": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "ANG",
-      "per_eur": "1.9597",
+      "per_eur": "1.9486",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "AOA": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "AOA",
-      "per_eur": "1006.09",
+      "per_eur": "1000.35",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "APT": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "APT",
-      "per_eur": "2.9432",
+      "per_eur": "2.8919",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "ARB": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "ARB",
-      "per_eur": "9.7212",
+      "per_eur": "9.3723",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "ARS": {
-      "as_of": "2026-11-24",
+      "as_of": "2026-12-01",
       "currency": "ARS",
-      "per_eur": "1748.1582",
+      "per_eur": "1756.062",
       "provider": "BCRA",
       "source": "frankfurter",
       "stale": false
     },
     "AUD": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "AUD",
-      "per_eur": "1.6644",
+      "per_eur": "1.6386",
       "provider": "ECB",
       "source": "ecb",
       "stale": false
     },
     "AWG": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "AWG",
-      "per_eur": "1.9604",
+      "per_eur": "1.9494",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "AXS": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "AXS",
-      "per_eur": "1.7338",
+      "per_eur": "1.7362",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "AZN": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "AZN",
-      "per_eur": "1.861",
+      "per_eur": "1.8509",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "BAM": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "BAM",
       "per_eur": "1.9558",
       "provider": null,
@@ -123,1247 +123,1247 @@
       "stale": false
     },
     "BBD": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "BBD",
-      "per_eur": "2.2028",
+      "per_eur": "2.2125",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "BCH": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "BCH",
-      "per_eur": "0.0054742",
+      "per_eur": "0.0050509",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "BDT": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "BDT",
-      "per_eur": "136.63",
+      "per_eur": "136.38",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "BHD": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "BHD",
-      "per_eur": "0.41166",
+      "per_eur": "0.40932",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "BIF": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "BIF",
-      "per_eur": "3296.23",
+      "per_eur": "3281.97",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "BMD": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "BMD",
-      "per_eur": "1.0948",
+      "per_eur": "1.0886",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "BND": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "BND",
-      "per_eur": "1.4131",
+      "per_eur": "1.407",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "BOB": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "BOB",
-      "per_eur": "12.9186",
+      "per_eur": "12.9913",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "BRL": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "BRL",
-      "per_eur": "6.4531",
+      "per_eur": "6.0715",
       "provider": "ECB",
       "source": "ecb",
       "stale": false
     },
     "BSD": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "BSD",
-      "per_eur": "1.104",
+      "per_eur": "1.0978",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "BTC": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "BTC",
-      "per_eur": "0.000018246",
+      "per_eur": "0.000018096",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "BTN": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "BTN",
-      "per_eur": "101.33",
+      "per_eur": "100.77",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "BWP": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "BWP",
-      "per_eur": "15.3144",
+      "per_eur": "15.351",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "BYN": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "BYN",
-      "per_eur": "3.2807",
+      "per_eur": "3.2847",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "BZD": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "BZD",
-      "per_eur": "2.219",
+      "per_eur": "2.2061",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "CAD": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "CAD",
-      "per_eur": "1.5591",
+      "per_eur": "1.5477",
       "provider": "ECB",
       "source": "ecb",
       "stale": false
     },
     "CDF": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "CDF",
-      "per_eur": "2506.35",
+      "per_eur": "2487.74",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "CHF": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "CHF",
-      "per_eur": "0.9085",
+      "per_eur": "0.9223",
       "provider": "ECB",
       "source": "ecb",
       "stale": false
     },
     "CHZ": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "CHZ",
-      "per_eur": "122.31",
+      "per_eur": "126.32",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "CLP": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "CLP",
-      "per_eur": "1124.46",
+      "per_eur": "1120.57",
       "provider": "BCCH",
       "source": "frankfurter",
       "stale": false
     },
     "CMD": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "CMD",
-      "per_eur": "1.0948",
+      "per_eur": "1.0886",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "CNH": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "CNH",
-      "per_eur": "7.2976",
+      "per_eur": "7.2484",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "CNY": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "CNY",
-      "per_eur": "7.2999",
+      "per_eur": "7.2306",
       "provider": "ECB",
       "source": "ecb",
       "stale": false
     },
     "COP": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "COP",
-      "per_eur": "3957.83",
+      "per_eur": "3766.0",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "CRC": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "CRC",
-      "per_eur": "485.84",
+      "per_eur": "481.4",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "CRV": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "CRV",
-      "per_eur": "6.4057",
+      "per_eur": "6.4153",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "CUP": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "CUP",
-      "per_eur": "26.276",
+      "per_eur": "26.127",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "CVE": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "CVE",
-      "per_eur": "110.26",
+      "per_eur": "110.24",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "CZK": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "CZK",
-      "per_eur": "24.435",
+      "per_eur": "24.337",
       "provider": "ECB",
       "source": "ecb",
       "stale": false
     },
     "DJF": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "DJF",
-      "per_eur": "194.47",
+      "per_eur": "193.51",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "DKK": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "DKK",
-      "per_eur": "7.4743",
+      "per_eur": "7.4734",
       "provider": "ECB",
       "source": "ecb",
       "stale": false
     },
     "DOP": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "DOP",
-      "per_eur": "66.316",
+      "per_eur": "66.977",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "DOT": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "DOT",
-      "per_eur": "1.6654",
+      "per_eur": "1.6497",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "DZD": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "DZD",
-      "per_eur": "150.51",
+      "per_eur": "149.97",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "EGP": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-01",
       "currency": "EGP",
-      "per_eur": "59.8406",
+      "per_eur": "58.97725",
       "provider": "CBE",
       "source": "frankfurter",
       "stale": false
     },
     "ENA": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "ENA",
-      "per_eur": "10.8762",
+      "per_eur": "10.4129",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "ERN": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "ERN",
-      "per_eur": "16.6167",
+      "per_eur": "16.5217",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "ETB": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "ETB",
-      "per_eur": "177.74",
+      "per_eur": "176.88",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "ETC": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "ETC",
-      "per_eur": "0.18683",
+      "per_eur": "0.19775",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "ETH": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "ETH",
-      "per_eur": "0.0006492",
+      "per_eur": "0.00064843",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "FIL": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "FIL",
-      "per_eur": "2.001",
+      "per_eur": "2.1231",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "FJD": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-03",
       "currency": "FJD",
-      "per_eur": "2.5187",
+      "per_eur": "2.5039",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "FKP": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "FKP",
-      "per_eur": "0.83634",
+      "per_eur": "0.83446",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "GBP": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "GBP",
-      "per_eur": "0.83730",
+      "per_eur": "0.83385",
       "provider": "ECB",
       "source": "ecb",
       "stale": false
     },
     "GEL": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "GEL",
-      "per_eur": "2.835",
+      "per_eur": "2.8184",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "GGP": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "GGP",
-      "per_eur": "0.83641",
+      "per_eur": "0.83459",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "GHS": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "GHS",
-      "per_eur": "12.9416",
+      "per_eur": "12.9302",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "GIP": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "GIP",
-      "per_eur": "0.84612",
+      "per_eur": "0.84471",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "GMD": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "GMD",
-      "per_eur": "81.04",
+      "per_eur": "80.23",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "GNF": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "GNF",
-      "per_eur": "9708",
+      "per_eur": "9662",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "GTQ": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "GTQ",
-      "per_eur": "8.37",
+      "per_eur": "8.3227",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "GYD": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "GYD",
-      "per_eur": "231.24",
+      "per_eur": "229.8",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "HKD": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "HKD",
-      "per_eur": "8.5709",
+      "per_eur": "8.5072",
       "provider": "ECB",
       "source": "ecb",
       "stale": false
     },
     "HNL": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "HNL",
-      "per_eur": "29.454",
+      "per_eur": "29.282",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "HTG": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "HTG",
-      "per_eur": "143.53",
+      "per_eur": "142.67",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "HUF": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "HUF",
-      "per_eur": "373.44",
+      "per_eur": "368.83",
       "provider": "ECB",
       "source": "ecb",
       "stale": false
     },
     "ICP": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "ICP",
-      "per_eur": "0.5453",
+      "per_eur": "0.55888",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "IDR": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "IDR",
-      "per_eur": "20055.72",
+      "per_eur": "19988.12",
       "provider": "ECB",
       "source": "ecb",
       "stale": false
     },
     "ILS": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "ILS",
-      "per_eur": "3.6948",
+      "per_eur": "3.5439",
       "provider": "ECB",
       "source": "ecb",
       "stale": false
     },
     "IMP": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "IMP",
-      "per_eur": "0.83641",
+      "per_eur": "0.83459",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "INR": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "INR",
-      "per_eur": "100.8590",
+      "per_eur": "100.9490",
       "provider": "ECB",
       "source": "ecb",
       "stale": false
     },
     "IQD": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "IQD",
-      "per_eur": "1658.22",
+      "per_eur": "1649.49",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "IRR": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "IRR",
-      "per_eur": "2136422",
+      "per_eur": "2142902",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "ISK": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "ISK",
-      "per_eur": "137.20",
+      "per_eur": "137.00",
       "provider": "ECB",
       "source": "ecb",
       "stale": false
     },
     "JEP": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "JEP",
-      "per_eur": "0.83641",
+      "per_eur": "0.83459",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "JMD": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "JMD",
-      "per_eur": "172.55",
+      "per_eur": "171.15",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "JOD": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "JOD",
-      "per_eur": "0.77623",
+      "per_eur": "0.77184",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "JPY": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "JPY",
-      "per_eur": "174.22",
+      "per_eur": "175.17",
       "provider": "ECB",
       "source": "ecb",
       "stale": false
     },
     "KES": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "KES",
-      "per_eur": "142.34",
+      "per_eur": "141.59",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "KGS": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "KGS",
-      "per_eur": "95.78",
+      "per_eur": "95.27",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "KHR": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "KHR",
-      "per_eur": "4465.04",
+      "per_eur": "4439.04",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "KMF": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "KMF",
-      "per_eur": "492.51",
+      "per_eur": "493.07",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "KPW": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "KPW",
-      "per_eur": "142.32",
+      "per_eur": "141.51",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "KRW": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "KRW",
-      "per_eur": "1471.19",
+      "per_eur": "1441.01",
       "provider": "ECB",
       "source": "ecb",
       "stale": false
     },
     "KWD": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "KWD",
-      "per_eur": "0.33989",
+      "per_eur": "0.33851",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "KYD": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "KYD",
-      "per_eur": "0.9166",
+      "per_eur": "0.9114",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "KZT": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "KZT",
-      "per_eur": "502.1",
+      "per_eur": "495.68",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "LAK": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "LAK",
-      "per_eur": "24598",
+      "per_eur": "24474",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "LBP": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "LBP",
-      "per_eur": "98792",
+      "per_eur": "98235",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "LKR": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "LKR",
-      "per_eur": "364.06",
+      "per_eur": "362.21",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "LRD": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "LRD",
-      "per_eur": "180.15",
+      "per_eur": "178.15",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "LSL": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "LSL",
-      "per_eur": "19.325",
+      "per_eur": "18.9637",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "LTC": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "LTC",
-      "per_eur": "0.026521",
+      "per_eur": "0.025407",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "LYD": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "LYD",
-      "per_eur": "7.102",
+      "per_eur": "7.059",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "MAD": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "MAD",
-      "per_eur": "10.9824",
+      "per_eur": "10.9801",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "MDL": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "MDL",
-      "per_eur": "20.098",
+      "per_eur": "20.106",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "MGA": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "MGA",
-      "per_eur": "5001",
+      "per_eur": "5013",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "MKD": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "MKD",
-      "per_eur": "61.571",
+      "per_eur": "61.706",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "MMK": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "MMK",
-      "per_eur": "2299.52",
+      "per_eur": "2285.5",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "MNT": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "MNT",
-      "per_eur": "3949.72",
+      "per_eur": "3931.4",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "MOP": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "MOP",
-      "per_eur": "8.8485",
+      "per_eur": "8.794",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "MRU": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "MRU",
-      "per_eur": "44.589",
+      "per_eur": "44.35",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "MUR": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "MUR",
-      "per_eur": "51.454",
+      "per_eur": "51.559",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "MVR": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "MVR",
-      "per_eur": "16.9069",
+      "per_eur": "16.8057",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "MWK": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "MWK",
-      "per_eur": "1898.79",
+      "per_eur": "1888.33",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "MXN": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "MXN",
-      "per_eur": "21.5422",
+      "per_eur": "21.2887",
       "provider": "ECB",
       "source": "ecb",
       "stale": false
     },
     "MYR": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "MYR",
-      "per_eur": "4.5047",
+      "per_eur": "4.5194",
       "provider": "ECB",
       "source": "ecb",
       "stale": false
     },
     "MZN": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "MZN",
-      "per_eur": "69.712",
+      "per_eur": "69.379",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "NAD": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "NAD",
-      "per_eur": "19.2984",
+      "per_eur": "18.9752",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "NGN": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-11-30",
       "currency": "NGN",
-      "per_eur": "1523.9642",
+      "per_eur": "1503.8168",
       "provider": "CBN",
       "source": "frankfurter",
       "stale": false
     },
     "NIO": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "NIO",
-      "per_eur": "40.097",
+      "per_eur": "39.87",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "NOK": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "NOK",
-      "per_eur": "10.7778",
+      "per_eur": "10.6840",
       "provider": "ECB",
       "source": "ecb",
       "stale": false
     },
     "NPR": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "NPR",
-      "per_eur": "162.33",
+      "per_eur": "161.31",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "NZD": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "NZD",
-      "per_eur": "2.0046",
+      "per_eur": "2.0022",
       "provider": "ECB",
       "source": "ecb",
       "stale": false
     },
     "OMR": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "OMR",
-      "per_eur": "0.42096",
+      "per_eur": "0.41858",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "PAB": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "PAB",
-      "per_eur": "1.0948",
+      "per_eur": "1.0898",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "PEN": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "PEN",
-      "per_eur": "3.811",
+      "per_eur": "3.7856",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "PGK": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "PGK",
-      "per_eur": "4.975",
+      "per_eur": "4.9454",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "PHP": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "PHP",
-      "per_eur": "69.558",
+      "per_eur": "69.466",
       "provider": "ECB",
       "source": "ecb",
       "stale": false
     },
     "PKR": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "PKR",
-      "per_eur": "303.15",
+      "per_eur": "301.48",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "PLN": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "PLN",
-      "per_eur": "4.4800",
+      "per_eur": "4.4228",
       "provider": "ECB",
       "source": "ecb",
       "stale": false
     },
     "POL": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "POL",
-      "per_eur": "14.3834",
+      "per_eur": "14.6825",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "PYG": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "PYG",
-      "per_eur": "7031",
+      "per_eur": "6885",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "QAR": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "QAR",
-      "per_eur": "3.9852",
+      "per_eur": "3.9626",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "RON": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "RON",
-      "per_eur": "5.3430",
+      "per_eur": "5.3379",
       "provider": "ECB",
       "source": "ecb",
       "stale": false
     },
     "RSD": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "RSD",
-      "per_eur": "117.7",
+      "per_eur": "117.67",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "RUB": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "RUB",
-      "per_eur": "90.01",
+      "per_eur": "90.24",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "RWF": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "RWF",
-      "per_eur": "1618.0",
+      "per_eur": "1609.7",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "SAR": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "SAR",
-      "per_eur": "4.1056",
+      "per_eur": "4.0824",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "SBD": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "SBD",
-      "per_eur": "8.869",
+      "per_eur": "8.815",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "SCR": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "SCR",
-      "per_eur": "15.862",
+      "per_eur": "15.6975",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "SDG": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "SDG",
-      "per_eur": "657.19",
+      "per_eur": "653.35",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "SEK": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "SEK",
-      "per_eur": "11.2385",
+      "per_eur": "11.2280",
       "provider": "ECB",
       "source": "ecb",
       "stale": false
     },
     "SGD": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "SGD",
-      "per_eur": "1.4129",
+      "per_eur": "1.4055",
       "provider": "ECB",
       "source": "ecb",
       "stale": false
     },
     "SHP": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "SHP",
-      "per_eur": "0.83634",
+      "per_eur": "0.83446",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "SLE": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "SLE",
-      "per_eur": "25.522",
+      "per_eur": "25.107",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "SNX": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "SNX",
-      "per_eur": "7.6963",
+      "per_eur": "7.7403",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "SOL": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "SOL",
-      "per_eur": "0.015532",
+      "per_eur": "0.01514",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "SOS": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "SOS",
-      "per_eur": "625.02",
+      "per_eur": "621.62",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "SRD": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "SRD",
-      "per_eur": "40.919",
+      "per_eur": "40.535",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "SSP": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "SSP",
-      "per_eur": "6421",
+      "per_eur": "6587",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "STN": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "STN",
-      "per_eur": "24.24",
+      "per_eur": "24.217",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "SUI": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "SUI",
-      "per_eur": "1.6467",
+      "per_eur": "1.6506",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "SVC": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "SVC",
-      "per_eur": "9.5848",
+      "per_eur": "9.5291",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "SYP": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "SYP",
-      "per_eur": "133.62",
+      "per_eur": "132.95",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "SZL": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "SZL",
-      "per_eur": "19.3092",
+      "per_eur": "18.965",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "THB": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "THB",
-      "per_eur": "37.321",
+      "per_eur": "36.970",
       "provider": "ECB",
       "source": "ecb",
       "stale": false
     },
     "TJS": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "TJS",
-      "per_eur": "10.0988",
+      "per_eur": "10.1189",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "TMT": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "TMT",
-      "per_eur": "3.8319",
+      "per_eur": "3.8102",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "TND": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "TND",
-      "per_eur": "3.3557",
+      "per_eur": "3.3477",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "TOP": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "TOP",
-      "per_eur": "2.6583",
+      "per_eur": "2.6546",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "TRY": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "TRY",
-      "per_eur": "55.4163",
+      "per_eur": "55.2163",
       "provider": "ECB",
       "source": "ecb",
       "stale": false
     },
     "TTD": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "TTD",
-      "per_eur": "7.3907",
+      "per_eur": "7.3459",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "TWD": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "TWD",
-      "per_eur": "36.183",
+      "per_eur": "35.878",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "TZS": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "TZS",
-      "per_eur": "2921.01",
+      "per_eur": "2920.0",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "UAH": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "UAH",
-      "per_eur": "49.586",
+      "per_eur": "49.175",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "UGX": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "UGX",
-      "per_eur": "4675.38",
+      "per_eur": "4680.84",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "UNI": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "UNI",
-      "per_eur": "0.23192",
+      "per_eur": "0.22975",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "USD": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "USD",
-      "per_eur": "1.0935",
+      "per_eur": "1.0856",
       "provider": "ECB",
       "source": "ecb",
       "stale": false
     },
     "UYU": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "UYU",
-      "per_eur": "44.506",
+      "per_eur": "44.46",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "UZS": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "UZS",
-      "per_eur": "13118",
+      "per_eur": "13084",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "VES": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "VES",
-      "per_eur": "1010.06",
+      "per_eur": "1011.46",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "VND": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "VND",
-      "per_eur": "28286",
+      "per_eur": "28341",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "VUV": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "VUV",
-      "per_eur": "133.08",
+      "per_eur": "132.76",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "WST": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "WST",
-      "per_eur": "3.0678",
+      "per_eur": "3.0574",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "XAF": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "XAF",
       "per_eur": "655.96",
       "provider": null,
@@ -1371,55 +1371,55 @@
       "stale": false
     },
     "XAG": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "XAG",
-      "per_eur": "0.026051",
+      "per_eur": "0.024926",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "XAU": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "XAU",
-      "per_eur": "0.00030542",
+      "per_eur": "0.00029991",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "XCD": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "XCD",
-      "per_eur": "2.9935",
+      "per_eur": "2.9761",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "XCG": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "XCG",
-      "per_eur": "1.9696",
+      "per_eur": "1.9587",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "XDR": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "XDR",
-      "per_eur": "0.81525",
+      "per_eur": "0.81209",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "XLM": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "XLM",
-      "per_eur": "8.5719",
+      "per_eur": "9.0002",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "XOF": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "XOF",
       "per_eur": "655.96",
       "provider": null,
@@ -1427,81 +1427,81 @@
       "stale": false
     },
     "XPD": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "XPD",
-      "per_eur": "0.0012423",
+      "per_eur": "0.0012088",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "XPF": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "XPF",
-      "per_eur": "119.51",
+      "per_eur": "119.62",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "XPT": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "XPT",
-      "per_eur": "0.00084213",
+      "per_eur": "0.00082063",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "XRP": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "XRP",
-      "per_eur": "1.1815",
+      "per_eur": "1.1523",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "XTZ": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "XTZ",
-      "per_eur": "5.1206",
+      "per_eur": "4.8292",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "YER": {
-      "as_of": "2026-11-26",
+      "as_of": "2026-12-03",
       "currency": "YER",
-      "per_eur": "258.92",
+      "per_eur": "257.58",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "ZAR": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "ZAR",
-      "per_eur": "19.3514",
+      "per_eur": "18.9029",
       "provider": "ECB",
       "source": "ecb",
       "stale": false
     },
     "ZEC": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "ZEC",
-      "per_eur": "0.0014328",
+      "per_eur": "0.0014139",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "ZMW": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "ZMW",
-      "per_eur": "22.707",
+      "per_eur": "22.893",
       "provider": null,
       "source": "frankfurter",
       "stale": false
     },
     "ZWG": {
-      "as_of": "2026-11-25",
+      "as_of": "2026-12-02",
       "currency": "ZWG",
-      "per_eur": "29.343",
+      "per_eur": "29.208",
       "provider": null,
       "source": "frankfurter",
       "stale": false
