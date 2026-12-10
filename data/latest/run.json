@@ -1,48 +1,48 @@
 {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-10",
   "files": {
-    "coverage.json": "4c9415df783f14ef0cf8fb1f74b8968fa434d44ac866c17f9d4ecbcf6ce7125a",
-    "fx.json": "be35bed5c86e2e42ee5a23315714f17bafc8dd0fb2d5af764ef4e77982d19ddc",
-    "prices.json": "63498b607b381bbd8def45b4b7ea7709344f2ece056b8f96cef22ce1e18c0855",
-    "review_queue.json": "bd38e8eb717588f0bc03c9a8d0b2fb91287e9bcc461923fc7f7208386ebbb65c"
+    "coverage.json": "de9700c9842688cbc81a6c58bcc9a2fd9b2cc61297e7d133b12254f362063422",
+    "fx.json": "d01c4ee906a4d7f9ecd488699ffeb0d3deb31701bd3507ef02722bc8f5ffa425",
+    "prices.json": "767b21691d552d3906474b9e4f0f1711aaf99902e502abf4ff6cdb769450d840",
+    "review_queue.json": "f45edb98c4095731bc6334198e9b69935bea3f34cd1f6ff0c275af185675ff64"
   },
-  "finished_at": "2026-12-03T03:49:30.994178+00:00",
+  "finished_at": "2026-12-10T03:48:47.655656+00:00",
   "report": {
-    "anomalies": 118,
+    "anomalies": 124,
     "dry_run": false,
     "errors": [
       "fx: frankfurter[BANREP] EUR failed: HTTPStatusError Client error '422 Unprocessable Entity' for url 'https://api.frankfurter.dev/v2/rates?base=EUR&quotes=COP&providers=BANREP'"
     ],
-    "finished_at": "2026-12-03T03:49:30.994178Z",
+    "finished_at": "2026-12-10T03:48:47.655656Z",
     "llm": {
-      "accepted_items": 8,
-      "calls": 75,
+      "accepted_items": 13,
+      "calls": 69,
       "errors": 0,
-      "jobs": 125,
-      "rejected_items": 113,
-      "reused": 15,
+      "jobs": 119,
+      "rejected_items": 110,
+      "reused": 13,
       "skipped_budget": 50
     },
     "obs_by_status": {
-      "accepted": 3738,
-      "carried_forward": 54,
-      "quarantined": 6,
-      "rejected": 73
+      "accepted": 3729,
+      "carried_forward": 61,
+      "quarantined": 11,
+      "rejected": 75
     },
-    "run_date": "2026-12-03",
-    "run_id": "2026-12-03-5c3c76",
-    "started_at": "2026-12-03T03:17:10.889230Z",
+    "run_date": "2026-12-10",
+    "run_id": "2026-12-10-950561",
+    "started_at": "2026-12-10T03:17:10.292635Z",
     "success_ratio": 0.9701,
     "tasks_by_status": {
       "failed": 17,
       "not_available": 98,
       "not_configured": 78,
-      "ok": 1082,
-      "partial": 54,
+      "ok": 1083,
+      "partial": 53,
       "wrong_country": 21
     },
     "tasks_total": 1350
   },
-  "run_id": "2026-12-03-5c3c76",
+  "run_id": "2026-12-10-950561",
   "schema_version": 1
 }
