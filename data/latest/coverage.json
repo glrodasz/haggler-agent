@@ -2461,1836 +2461,1884 @@
     "country": "ME",
     "failing_since": null,
     "service_id": "canva",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "MK",
+    "failing_since": null,
+    "service_id": "canva",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "MT",
+    "failing_since": null,
+    "service_id": "canva",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "MX",
+    "failing_since": null,
+    "service_id": "canva",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "NG",
+    "failing_since": null,
+    "service_id": "canva",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "NI",
+    "failing_since": null,
+    "service_id": "canva",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "NL",
+    "failing_since": null,
+    "service_id": "canva",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "NO",
+    "failing_since": null,
+    "service_id": "canva",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "PA",
+    "failing_since": null,
+    "service_id": "canva",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "PE",
+    "failing_since": null,
+    "service_id": "canva",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "PH",
+    "failing_since": null,
+    "service_id": "canva",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "PK",
+    "failing_since": null,
+    "service_id": "canva",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "PL",
+    "failing_since": null,
+    "service_id": "canva",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "PT",
+    "failing_since": null,
+    "service_id": "canva",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "PY",
+    "failing_since": null,
+    "service_id": "canva",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "RO",
+    "failing_since": null,
+    "service_id": "canva",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "RS",
+    "failing_since": null,
+    "service_id": "canva",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "SE",
+    "failing_since": null,
+    "service_id": "canva",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "SI",
+    "failing_since": null,
+    "service_id": "canva",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "SK",
+    "failing_since": null,
+    "service_id": "canva",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "SV",
+    "failing_since": null,
+    "service_id": "canva",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "TR",
+    "failing_since": null,
+    "service_id": "canva",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "UA",
+    "failing_since": null,
+    "service_id": "canva",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "US",
+    "failing_since": null,
+    "service_id": "canva",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "UY",
+    "failing_since": null,
+    "service_id": "canva",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "VE",
+    "failing_since": null,
+    "service_id": "canva",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "VN",
+    "failing_since": null,
+    "service_id": "canva",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "ZA",
+    "failing_since": null,
+    "service_id": "canva",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "AL",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "AR",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "AT",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "BA",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "BE",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "BG",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "BO",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "BR",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "CA",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "CH",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "CL",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "CO",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "CR",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "CY",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "CZ",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "DE",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "DK",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "DO",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "EC",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "EE",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "EG",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "ES",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "FI",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "FR",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "GB",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "GR",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "GT",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "HN",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "HR",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "HU",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "ID",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "IE",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "IN",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "IS",
+    "failing_since": "2026-10-22",
+    "service_id": "chatgpt",
+    "status": "wrong_country"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "IT",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "LT",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "LU",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "LV",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "MD",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "ME",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "MK",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "MT",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "MX",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "NG",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "NI",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "NL",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "NO",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "PA",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "PE",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "PH",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "PK",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "PL",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "PT",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "PY",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "RO",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "RS",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "SE",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "SI",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "SK",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "SV",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "TR",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "UA",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "US",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "UY",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "VE",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "not_available"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "VN",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "ZA",
+    "failing_since": null,
+    "service_id": "chatgpt",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "AL",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "AR",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "AT",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "BA",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "BE",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "BG",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "BO",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "BR",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "CA",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "CH",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "CL",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "CO",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "CR",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "CY",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "CZ",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "DE",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "DK",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "DO",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "EC",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "EE",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "EG",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "ES",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "FI",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "FR",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "GB",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "GR",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "GT",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "HN",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "HR",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "HU",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "ID",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "IE",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "IN",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "IS",
+    "failing_since": "2026-10-22",
+    "service_id": "claude",
+    "status": "wrong_country"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "IT",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "LT",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "LU",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "LV",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "MD",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "ME",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "MK",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "MT",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "MX",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "NG",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "NI",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "NL",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "NO",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "PA",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "PE",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "PH",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "PK",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "PL",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "PT",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "PY",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "RO",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "RS",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "SE",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "SI",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "SK",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "SV",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "TR",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "UA",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "US",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "UY",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "VE",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "not_available"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "VN",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "ZA",
+    "failing_since": null,
+    "service_id": "claude",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "AL",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "AR",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "AT",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "BA",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "BE",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "BG",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "BO",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "BR",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "CA",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "CH",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "CL",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "CO",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "CR",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "CY",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "CZ",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "DE",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "DK",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "DO",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "EC",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "EE",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "EG",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "ES",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "FI",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "FR",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "GB",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "GR",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "GT",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "HN",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "HR",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "HU",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "ID",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "IE",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "IN",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "IS",
+    "failing_since": "2026-10-22",
+    "service_id": "crunchyroll",
+    "status": "wrong_country"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "IT",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "LT",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "LU",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "LV",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "MD",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "ME",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "MK",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "MT",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "MX",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "NG",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "NI",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "NL",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "NO",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "PA",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "PE",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "PH",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "PK",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "PL",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "PT",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "PY",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "RO",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "RS",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "SE",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "SI",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "SK",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "SV",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "TR",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "UA",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "US",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "UY",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "VE",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "VN",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "ZA",
+    "failing_since": null,
+    "service_id": "crunchyroll",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "AL",
+    "failing_since": null,
+    "service_id": "deezer",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "AR",
+    "failing_since": null,
+    "service_id": "deezer",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "AT",
+    "failing_since": null,
+    "service_id": "deezer",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "BA",
+    "failing_since": null,
+    "service_id": "deezer",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "BE",
+    "failing_since": null,
+    "service_id": "deezer",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "BG",
+    "failing_since": null,
+    "service_id": "deezer",
     "status": "partial"
   },
   {
     "adapter_id": "appstore_iap",
     "channel": "ios_iap",
-    "country": "MK",
-    "failing_since": null,
-    "service_id": "canva",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "MT",
-    "failing_since": null,
-    "service_id": "canva",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "MX",
-    "failing_since": null,
-    "service_id": "canva",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "NG",
-    "failing_since": null,
-    "service_id": "canva",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "NI",
-    "failing_since": null,
-    "service_id": "canva",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "NL",
-    "failing_since": null,
-    "service_id": "canva",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "NO",
-    "failing_since": null,
-    "service_id": "canva",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "PA",
-    "failing_since": null,
-    "service_id": "canva",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "PE",
-    "failing_since": null,
-    "service_id": "canva",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "PH",
-    "failing_since": null,
-    "service_id": "canva",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "PK",
-    "failing_since": null,
-    "service_id": "canva",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "PL",
-    "failing_since": null,
-    "service_id": "canva",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "PT",
-    "failing_since": null,
-    "service_id": "canva",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "PY",
-    "failing_since": null,
-    "service_id": "canva",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "RO",
-    "failing_since": null,
-    "service_id": "canva",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "RS",
-    "failing_since": null,
-    "service_id": "canva",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "SE",
-    "failing_since": null,
-    "service_id": "canva",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "SI",
-    "failing_since": null,
-    "service_id": "canva",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "SK",
-    "failing_since": null,
-    "service_id": "canva",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "SV",
-    "failing_since": null,
-    "service_id": "canva",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "TR",
-    "failing_since": null,
-    "service_id": "canva",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "UA",
-    "failing_since": null,
-    "service_id": "canva",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "US",
-    "failing_since": null,
-    "service_id": "canva",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "UY",
-    "failing_since": null,
-    "service_id": "canva",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "VE",
-    "failing_since": null,
-    "service_id": "canva",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "VN",
-    "failing_since": null,
-    "service_id": "canva",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "ZA",
-    "failing_since": null,
-    "service_id": "canva",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "AL",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "AR",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "AT",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "BA",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "BE",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "BG",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
     "country": "BO",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "BR",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "CA",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "CH",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "CL",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "CO",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "CR",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "CY",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "CZ",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "DE",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "DK",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "DO",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "EC",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "EE",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "EG",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "ES",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "FI",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "FR",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "GB",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "GR",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "GT",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "HN",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "HR",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "HU",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "ID",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "IE",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "IN",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "IS",
-    "failing_since": "2026-10-22",
-    "service_id": "chatgpt",
-    "status": "wrong_country"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "IT",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "LT",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "LU",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "LV",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "MD",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "ME",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "MK",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "MT",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "MX",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "NG",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "NI",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "NL",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "NO",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "PA",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "PE",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "PH",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "PK",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "PL",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "PT",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "PY",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "RO",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "RS",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "SE",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "SI",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "SK",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "SV",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "TR",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "UA",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "US",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "UY",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "VE",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "not_available"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "VN",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "ZA",
-    "failing_since": null,
-    "service_id": "chatgpt",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "AL",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "AR",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "AT",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "BA",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "BE",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "BG",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "BO",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "BR",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "CA",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "CH",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "CL",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "CO",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "CR",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "CY",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "CZ",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "DE",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "DK",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "DO",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "EC",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "EE",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "EG",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "ES",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "FI",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "FR",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "GB",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "GR",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "GT",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "HN",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "HR",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "HU",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "ID",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "IE",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "IN",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "IS",
-    "failing_since": "2026-10-22",
-    "service_id": "claude",
-    "status": "wrong_country"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "IT",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "LT",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "LU",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "LV",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "MD",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "ME",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "MK",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "MT",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "MX",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "NG",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "NI",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "NL",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "NO",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "PA",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "PE",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "PH",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "PK",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "PL",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "PT",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "PY",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "RO",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "RS",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "SE",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "SI",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "SK",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "SV",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "TR",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "UA",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "US",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "UY",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "VE",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "not_available"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "VN",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "ZA",
-    "failing_since": null,
-    "service_id": "claude",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "AL",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "AR",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "AT",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "BA",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "BE",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "BG",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "BO",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "BR",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "CA",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "CH",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "CL",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "CO",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "CR",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "CY",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "CZ",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "DE",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "DK",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "DO",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "EC",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "EE",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "EG",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "ES",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "FI",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "FR",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "GB",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "GR",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "GT",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "HN",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "HR",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "HU",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "ID",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "IE",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "IN",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "IS",
-    "failing_since": "2026-10-22",
-    "service_id": "crunchyroll",
-    "status": "wrong_country"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "IT",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "LT",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "LU",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "LV",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "MD",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "ME",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "MK",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "MT",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "MX",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "NG",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "NI",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "NL",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "NO",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "PA",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "PE",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "PH",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "PK",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "PL",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "PT",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "PY",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "RO",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "RS",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "SE",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "SI",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "SK",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "SV",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "TR",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "UA",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "US",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "UY",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "VE",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "VN",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "ZA",
-    "failing_since": null,
-    "service_id": "crunchyroll",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "AL",
     "failing_since": null,
     "service_id": "deezer",
     "status": "ok"
@@ -4298,7 +4346,7 @@
   {
     "adapter_id": "appstore_iap",
     "channel": "ios_iap",
-    "country": "AR",
+    "country": "BR",
     "failing_since": null,
     "service_id": "deezer",
     "status": "ok"
@@ -4306,182 +4354,134 @@
   {
     "adapter_id": "appstore_iap",
     "channel": "ios_iap",
-    "country": "AT",
-    "failing_since": "2026-12-03",
+    "country": "CA",
+    "failing_since": null,
+    "service_id": "deezer",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "CH",
+    "failing_since": null,
+    "service_id": "deezer",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "CL",
+    "failing_since": null,
+    "service_id": "deezer",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "CO",
+    "failing_since": null,
+    "service_id": "deezer",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "CR",
+    "failing_since": null,
+    "service_id": "deezer",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "CY",
+    "failing_since": null,
+    "service_id": "deezer",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "CZ",
+    "failing_since": null,
+    "service_id": "deezer",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "DE",
+    "failing_since": null,
+    "service_id": "deezer",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "DK",
+    "failing_since": null,
+    "service_id": "deezer",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "DO",
+    "failing_since": null,
+    "service_id": "deezer",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "EC",
+    "failing_since": null,
+    "service_id": "deezer",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "EE",
+    "failing_since": null,
+    "service_id": "deezer",
+    "status": "partial"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "EG",
+    "failing_since": null,
+    "service_id": "deezer",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "ES",
+    "failing_since": null,
+    "service_id": "deezer",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "FI",
+    "failing_since": null,
+    "service_id": "deezer",
+    "status": "ok"
+  },
+  {
+    "adapter_id": "appstore_iap",
+    "channel": "ios_iap",
+    "country": "FR",
+    "failing_since": "2026-12-10",
     "service_id": "deezer",
     "status": "failed"
   },
   {
     "adapter_id": "appstore_iap",
     "channel": "ios_iap",
-    "country": "BA",
-    "failing_since": "2026-12-03",
-    "service_id": "deezer",
-    "status": "failed"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "BE",
-    "failing_since": null,
-    "service_id": "deezer",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "BG",
-    "failing_since": null,
-    "service_id": "deezer",
-    "status": "partial"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "BO",
-    "failing_since": null,
-    "service_id": "deezer",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "BR",
-    "failing_since": null,
-    "service_id": "deezer",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "CA",
-    "failing_since": null,
-    "service_id": "deezer",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "CH",
-    "failing_since": null,
-    "service_id": "deezer",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "CL",
-    "failing_since": null,
-    "service_id": "deezer",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "CO",
-    "failing_since": null,
-    "service_id": "deezer",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "CR",
-    "failing_since": null,
-    "service_id": "deezer",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "CY",
-    "failing_since": null,
-    "service_id": "deezer",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "CZ",
-    "failing_since": null,
-    "service_id": "deezer",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "DE",
-    "failing_since": null,
-    "service_id": "deezer",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "DK",
-    "failing_since": null,
-    "service_id": "deezer",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "DO",
-    "failing_since": null,
-    "service_id": "deezer",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "EC",
-    "failing_since": null,
-    "service_id": "deezer",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "EE",
-    "failing_since": null,
-    "service_id": "deezer",
-    "status": "partial"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "EG",
-    "failing_since": null,
-    "service_id": "deezer",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "ES",
-    "failing_since": null,
-    "service_id": "deezer",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "FI",
-    "failing_since": null,
-    "service_id": "deezer",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
-    "country": "FR",
-    "failing_since": null,
-    "service_id": "deezer",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "appstore_iap",
-    "channel": "ios_iap",
     "country": "GB",
     "failing_since": null,
     "service_id": "deezer",
@@ -4595,9 +4595,9 @@
     "adapter_id": "appstore_iap",
     "channel": "ios_iap",
     "country": "MD",
-    "failing_since": "2026-12-03",
+    "failing_since": null,
     "service_id": "deezer",
-    "status": "failed"
+    "status": "ok"
   },
   {
     "adapter_id": "appstore_iap",
@@ -4683,9 +4683,9 @@
     "adapter_id": "appstore_iap",
     "channel": "ios_iap",
     "country": "PH",
-    "failing_since": null,
+    "failing_since": "2026-12-10",
     "service_id": "deezer",
-    "status": "ok"
+    "status": "failed"
   },
   {
     "adapter_id": "appstore_iap",
@@ -4723,9 +4723,9 @@
     "adapter_id": "appstore_iap",
     "channel": "ios_iap",
     "country": "RO",
-    "failing_since": null,
+    "failing_since": "2026-12-10",
     "service_id": "deezer",
-    "status": "ok"
+    "status": "failed"
   },
   {
     "adapter_id": "appstore_iap",
@@ -4805,7 +4805,7 @@
     "country": "VE",
     "failing_since": null,
     "service_id": "deezer",
-    "status": "ok"
+    "status": "partial"
   },
   {
     "adapter_id": "appstore_iap",
@@ -4949,7 +4949,7 @@
     "country": "DE",
     "failing_since": null,
     "service_id": "disney_plus",
-    "status": "partial"
+    "status": "ok"
   },
   {
     "adapter_id": "appstore_iap",
@@ -5021,7 +5021,7 @@
     "country": "GB",
     "failing_since": null,
     "service_id": "disney_plus",
-    "status": "partial"
+    "status": "ok"
   },
   {
     "adapter_id": "appstore_iap",
@@ -5405,7 +5405,7 @@
     "country": "CL",
     "failing_since": null,
     "service_id": "duolingo",
-    "status": "ok"
+    "status": "partial"
   },
   {
     "adapter_id": "appstore_iap",
@@ -5501,7 +5501,7 @@
     "country": "FI",
     "failing_since": null,
     "service_id": "duolingo",
-    "status": "partial"
+    "status": "ok"
   },
   {
     "adapter_id": "appstore_iap",
@@ -5685,7 +5685,7 @@
     "country": "NL",
     "failing_since": null,
     "service_id": "duolingo",
-    "status": "ok"
+    "status": "partial"
   },
   {
     "adapter_id": "appstore_iap",
@@ -5829,7 +5829,7 @@
     "country": "UY",
     "failing_since": null,
     "service_id": "duolingo",
-    "status": "partial"
+    "status": "ok"
   },
   {
     "adapter_id": "appstore_iap",
@@ -5853,7 +5853,7 @@
     "country": "ZA",
     "failing_since": null,
     "service_id": "duolingo",
-    "status": "ok"
+    "status": "partial"
   },
   {
     "adapter_id": "appstore_iap",
@@ -6867,9 +6867,9 @@
     "adapter_id": "appstore_iap",
     "channel": "ios_iap",
     "country": "UA",
-    "failing_since": "2026-12-03",
+    "failing_since": null,
     "service_id": "hbo_max",
-    "status": "failed"
+    "status": "ok"
   },
   {
     "adapter_id": "appstore_iap",
@@ -9059,9 +9059,9 @@
     "adapter_id": "amazon_prime",
     "channel": "web",
     "country": "BE",
-    "failing_since": null,
+    "failing_since": "2026-12-10",
     "service_id": "prime_video",
-    "status": "ok"
+    "status": "failed"
   },
   {
     "adapter_id": "amazon_prime",
@@ -9139,9 +9139,9 @@
     "adapter_id": "amazon_prime",
     "channel": "web",
     "country": "NL",
-    "failing_since": null,
+    "failing_since": "2026-12-10",
     "service_id": "prime_video",
-    "status": "ok"
+    "status": "failed"
   },
   {
     "adapter_id": "amazon_prime",
@@ -9155,9 +9155,9 @@
     "adapter_id": "amazon_prime",
     "channel": "web",
     "country": "SE",
-    "failing_since": "2026-12-03",
+    "failing_since": null,
     "service_id": "prime_video",
-    "status": "failed"
+    "status": "ok"
   },
   {
     "adapter_id": "amazon_prime",

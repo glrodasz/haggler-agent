@@ -2,292 +2,410 @@
   {
     "current": {
       "adapter_id": "apple_marketing",
+      "amount": "2190",
+      "billing_period": "month",
+      "channel": "web",
+      "confidence": 0.9,
+      "content_hash": "09a0a5f9e51dc9b1",
+      "country": "HU",
+      "currency": "HUF",
+      "evidence_snippet": "yéni előfizetés) vagy 3690 Ft (Családi előfizetés). Az előfizetés annak lemondásáig automatikusan megújul. A családi előfizetéshez Családi megosztás szükséges. További információ: apple.com/family-sharing. Az ajánlat feltételekkel érvényes.",
+      "extraction": "parser",
+      "flags": [
+        "apple_billing",
+        "big_change"
+      ],
+      "monthly_equiv": "2190.00",
+      "monthly_eur": "5.9498",
+      "obs_key": "apple_music:family:HU:web:month",
+      "observed_at": "2026-12-10T03:20:59.579788Z",
+      "plan_id": "family",
+      "plan_label_raw": "** Csak új Egyéni vagy Családi előfizetőknek. A három hónapos ingyenes próbaidőszak igénybevételéhez az ajánlatot iPhone",
+      "reused": false,
+      "service_id": "apple_music",
+      "source_kind": "official",
+      "source_url": "https://www.apple.com/hu/apple-music/",
+      "status": "quarantined",
+      "vat_included": true
+    },
+    "obs_key": "apple_music:family:HU:web:month",
+    "previous": {
+      "adapter_id": "apple_marketing",
+      "amount": "3690",
+      "billing_period": "month",
+      "channel": "web",
+      "confidence": 0.9,
+      "country": "HU",
+      "currency": "HUF",
+      "extraction": "parser",
+      "first_seen": "2026-10-16",
+      "flags": [
+        "apple_billing"
+      ],
+      "last_changed": "2026-11-20",
+      "monthly_equiv": "3690.00",
+      "obs_key": "apple_music:family:HU:web:month",
+      "plan_id": "family",
+      "plan_label_raw": "Csak új előfizetőknek. 3690 Ft havonta az ingyenes próbaidőszak után. Az előfizetés annak lemondásáig automatikusan megú",
+      "service_id": "apple_music",
+      "source_kind": "official",
+      "source_url": "https://www.apple.com/hu/apple-music/",
+      "status": "accepted",
+      "vat_included": true
+    },
+    "rule": "big_change",
+    "rules": [
+      "big_change"
+    ]
+  },
+  {
+    "current": {
+      "adapter_id": "apple_marketing",
+      "amount": "139",
+      "billing_period": "month",
+      "channel": "web",
+      "confidence": 0.9,
+      "content_hash": "24e8851d4261206a",
+      "country": "NO",
+      "currency": "NOK",
+      "evidence_snippet": "bonnement) eller kr 219 per måned (familieabonnement) etter prøveperioden. Abonnementet fornyes automatisk til det blir sagt opp. Familieabonnement krever Familiedeling. Du finner mer informasjon på apple.com/family-sharing. Vilkår gjelder.",
+      "extraction": "parser",
+      "flags": [
+        "apple_billing",
+        "big_change"
+      ],
+      "monthly_equiv": "139.00",
+      "monthly_eur": "12.9870",
+      "obs_key": "apple_music:family:NO:web:month",
+      "observed_at": "2026-12-10T03:20:08.536739Z",
+      "plan_id": "family",
+      "plan_label_raw": "** Kun for nye abonnenter med individuelt abonnement eller familieabonnement. For å få tre måneder gratis må tilbudet lø",
+      "reused": false,
+      "service_id": "apple_music",
+      "source_kind": "official",
+      "source_url": "https://www.apple.com/no/apple-music/",
+      "status": "quarantined",
+      "vat_included": true
+    },
+    "obs_key": "apple_music:family:NO:web:month",
+    "previous": {
+      "adapter_id": "apple_marketing",
+      "amount": "219",
+      "billing_period": "month",
+      "channel": "web",
+      "confidence": 0.7,
+      "country": "NO",
+      "currency": "NOK",
+      "extraction": "llm",
+      "first_seen": "2026-10-16",
+      "flags": [
+        "apple_billing"
+      ],
+      "last_changed": "2026-10-16",
+      "monthly_equiv": "219.00",
+      "obs_key": "apple_music:family:NO:web:month",
+      "plan_id": "family",
+      "plan_label_raw": "Familieabonnement",
+      "service_id": "apple_music",
+      "source_kind": "official",
+      "source_url": "https://www.apple.com/no/apple-music/",
+      "status": "accepted",
+      "vat_included": true
+    },
+    "rule": "big_change",
+    "rules": [
+      "big_change"
+    ]
+  },
+  {
+    "current": {
+      "adapter_id": "appstore_iap",
+      "amount": "4999.99",
+      "billing_period": "year",
+      "channel": "ios_iap",
+      "confidence": 0.9,
+      "content_hash": "69229488149c843d",
+      "country": "TR",
+      "currency": "TRY",
+      "evidence_snippet": "Google AI Plus (2 TB) ₺4.999,99",
+      "extraction": "parser",
+      "flags": [
+        "iap_maybe_marked_up",
+        "big_change"
+      ],
+      "monthly_equiv": "416.67",
+      "monthly_eur": "7.4985",
+      "obs_key": "google_one:ai_plus:TR:ios_iap:year",
+      "observed_at": "2026-12-10T03:28:45.841505Z",
+      "plan_id": "ai_plus",
+      "plan_label_raw": "Google AI Plus (2 TB)",
+      "reused": false,
+      "service_id": "google_one",
+      "source_kind": "official",
+      "source_url": "https://apps.apple.com/tr/app/google-one/id1451784328",
+      "status": "quarantined",
+      "vat_included": true
+    },
+    "obs_key": "google_one:ai_plus:TR:ios_iap:year",
+    "previous": {
+      "adapter_id": "appstore_iap",
+      "amount": "3649.99",
+      "billing_period": "year",
+      "channel": "ios_iap",
+      "confidence": 0.9,
+      "country": "TR",
+      "currency": "TRY",
+      "extraction": "parser",
+      "first_seen": "2026-10-15",
+      "flags": [
+        "iap_maybe_marked_up"
+      ],
+      "last_changed": "2026-10-15",
+      "monthly_equiv": "304.17",
+      "obs_key": "google_one:ai_plus:TR:ios_iap:year",
+      "plan_id": "ai_plus",
+      "plan_label_raw": "Google AI Plus (2 TB)",
+      "service_id": "google_one",
+      "source_kind": "official",
+      "source_url": "https://apps.apple.com/tr/app/google-one/id1451784328",
+      "status": "accepted",
+      "vat_included": true
+    },
+    "rule": "big_change",
+    "rules": [
+      "big_change"
+    ]
+  },
+  {
+    "current": {
+      "adapter_id": "appstore_iap",
       "amount": "9.99",
       "billing_period": "month",
-      "channel": "web",
+      "channel": "ios_iap",
       "confidence": 0.9,
-      "content_hash": "00679568d6a0231f",
-      "country": "DE",
-      "currency": "EUR",
-      "evidence_snippet": "Hol dir Apple TV für nur 9,99 € pro Monat nach Ablauf des kostenlosen 7‑tägigen Probeabos. Und teile Apple TV mit deiner Familie.",
-      "extraction": "parser",
-      "flags": [
-        "apple_billing",
-        "big_change"
-      ],
-      "monthly_equiv": "9.99",
-      "monthly_eur": "9.9900",
-      "obs_key": "apple_tv:standard:DE:web:month",
-      "observed_at": "2026-12-03T03:23:05.118128Z",
-      "plan_id": "standard",
-      "plan_label_raw": "Apple TV",
-      "reused": false,
-      "service_id": "apple_tv",
-      "source_kind": "official",
-      "source_url": "https://www.apple.com/de/apple-tv/",
-      "status": "quarantined",
-      "vat_included": true
-    },
-    "obs_key": "apple_tv:standard:DE:web:month",
-    "previous": {
-      "adapter_id": "apple_marketing",
-      "amount": "4.99",
-      "billing_period": "month",
-      "channel": "web",
-      "confidence": 0.9,
-      "country": "DE",
-      "currency": "EUR",
-      "extraction": "parser",
-      "first_seen": "2026-10-15",
-      "flags": [
-        "apple_billing"
-      ],
-      "last_changed": "2026-11-24",
-      "monthly_equiv": "4.99",
-      "obs_key": "apple_tv:standard:DE:web:month",
-      "plan_id": "standard",
-      "plan_label_raw": "Apple TV",
-      "service_id": "apple_tv",
-      "source_kind": "official",
-      "source_url": "https://www.apple.com/de/apple-tv/",
-      "status": "accepted",
-      "vat_included": true
-    },
-    "rule": "big_change",
-    "rules": [
-      "big_change"
-    ]
-  },
-  {
-    "current": {
-      "adapter_id": "apple_marketing",
-      "amount": "34.99",
-      "billing_period": "month",
-      "channel": "web",
-      "confidence": 0.9,
-      "content_hash": "70ded01290903727",
-      "country": "PL",
-      "currency": "PLN",
-      "evidence_snippet": "Apple TV za jedyne 34,99 zł miesięcznie po bezpłatnym 7-dniowym okresie próbnym. Podziel się Apple TV z rodziną",
-      "extraction": "parser",
-      "flags": [
-        "apple_billing",
-        "big_change"
-      ],
-      "monthly_equiv": "34.99",
-      "monthly_eur": "7.9113",
-      "obs_key": "apple_tv:standard:PL:web:month",
-      "observed_at": "2026-12-03T03:23:01.863647Z",
-      "plan_id": "standard",
-      "plan_label_raw": "Apple TV",
-      "reused": false,
-      "service_id": "apple_tv",
-      "source_kind": "official",
-      "source_url": "https://www.apple.com/pl/apple-tv/",
-      "status": "quarantined",
-      "vat_included": true
-    },
-    "obs_key": "apple_tv:standard:PL:web:month",
-    "previous": {
-      "adapter_id": "apple_marketing",
-      "amount": "16.99",
-      "billing_period": "month",
-      "channel": "web",
-      "confidence": 0.9,
-      "country": "PL",
-      "currency": "PLN",
-      "extraction": "parser",
-      "first_seen": "2026-10-15",
-      "flags": [
-        "apple_billing"
-      ],
-      "last_changed": "2026-11-24",
-      "monthly_equiv": "16.99",
-      "obs_key": "apple_tv:standard:PL:web:month",
-      "plan_id": "standard",
-      "plan_label_raw": "Apple TV",
-      "service_id": "apple_tv",
-      "source_kind": "official",
-      "source_url": "https://www.apple.com/pl/apple-tv/",
-      "status": "accepted",
-      "vat_included": true
-    },
-    "rule": "big_change",
-    "rules": [
-      "big_change"
-    ]
-  },
-  {
-    "current": {
-      "adapter_id": "apple_marketing",
-      "amount": "9.99",
-      "billing_period": "month",
-      "channel": "web",
-      "confidence": 0.9,
-      "content_hash": "f90abbd9ec8333b8",
-      "country": "PT",
-      "currency": "EUR",
-      "evidence_snippet": "Apple TV por apenas 9,99 € por mês após o período experimental de 7 dias. E partilhe a Apple TV com a sua família.",
-      "extraction": "parser",
-      "flags": [
-        "apple_billing",
-        "big_change"
-      ],
-      "monthly_equiv": "9.99",
-      "monthly_eur": "9.9900",
-      "obs_key": "apple_tv:standard:PT:web:month",
-      "observed_at": "2026-12-03T03:23:17.049871Z",
-      "plan_id": "standard",
-      "plan_label_raw": "Apple TV",
-      "reused": false,
-      "service_id": "apple_tv",
-      "source_kind": "official",
-      "source_url": "https://www.apple.com/pt/apple-tv/",
-      "status": "quarantined",
-      "vat_included": true
-    },
-    "obs_key": "apple_tv:standard:PT:web:month",
-    "previous": {
-      "adapter_id": "apple_marketing",
-      "amount": "4.99",
-      "billing_period": "month",
-      "channel": "web",
-      "confidence": 0.9,
-      "country": "PT",
-      "currency": "EUR",
-      "extraction": "parser",
-      "first_seen": "2026-10-15",
-      "flags": [
-        "apple_billing"
-      ],
-      "last_changed": "2026-11-24",
-      "monthly_equiv": "4.99",
-      "obs_key": "apple_tv:standard:PT:web:month",
-      "plan_id": "standard",
-      "plan_label_raw": "Apple TV",
-      "service_id": "apple_tv",
-      "source_kind": "official",
-      "source_url": "https://www.apple.com/pt/apple-tv/",
-      "status": "accepted",
-      "vat_included": true
-    },
-    "rule": "big_change",
-    "rules": [
-      "big_change"
-    ]
-  },
-  {
-    "current": {
-      "adapter_id": "apple_marketing",
-      "amount": "119",
-      "billing_period": "month",
-      "channel": "web",
-      "confidence": 0.9,
-      "content_hash": "18e2178febdc05b7",
-      "country": "SE",
-      "currency": "SEK",
-      "evidence_snippet": "Få Apple TV för bara 119 kr per månad efter en kostnadsfri provperiod på sju dagar. Och dela Apple TV med familjen.",
-      "extraction": "parser",
-      "flags": [
-        "apple_billing",
-        "big_change"
-      ],
-      "monthly_equiv": "119.00",
-      "monthly_eur": "10.5985",
-      "obs_key": "apple_tv:standard:SE:web:month",
-      "observed_at": "2026-12-03T03:22:40.832155Z",
-      "plan_id": "standard",
-      "plan_label_raw": "Apple TV",
-      "reused": false,
-      "service_id": "apple_tv",
-      "source_kind": "official",
-      "source_url": "https://www.apple.com/se/apple-tv/",
-      "status": "quarantined",
-      "vat_included": true
-    },
-    "obs_key": "apple_tv:standard:SE:web:month",
-    "previous": {
-      "adapter_id": "apple_marketing",
-      "amount": "59",
-      "billing_period": "month",
-      "channel": "web",
-      "confidence": 0.9,
-      "country": "SE",
-      "currency": "SEK",
-      "extraction": "parser",
-      "first_seen": "2026-10-15",
-      "flags": [
-        "apple_billing"
-      ],
-      "last_changed": "2026-11-24",
-      "monthly_equiv": "59.00",
-      "obs_key": "apple_tv:standard:SE:web:month",
-      "plan_id": "standard",
-      "plan_label_raw": "Apple TV",
-      "service_id": "apple_tv",
-      "source_kind": "official",
-      "source_url": "https://www.apple.com/se/apple-tv/",
-      "status": "accepted",
-      "vat_included": true
-    },
-    "rule": "big_change",
-    "rules": [
-      "big_change"
-    ]
-  },
-  {
-    "current": {
-      "adapter_id": "apple_marketing",
-      "amount": "14.99",
-      "billing_period": "month",
-      "channel": "web",
-      "confidence": 0.9,
-      "content_hash": "05ea38136ccef148",
-      "country": "US",
+      "content_hash": "55794d4a6b084796",
+      "country": "AR",
       "currency": "USD",
-      "evidence_snippet": "Get Apple TV for just $14.99 per month after a free 7-day trial. And share Apple TV with your family.",
+      "evidence_snippet": "Platino Mensual USD 9.99",
       "extraction": "parser",
       "flags": [
-        "apple_billing",
+        "iap_maybe_marked_up",
         "big_change"
       ],
-      "monthly_equiv": "14.99",
-      "monthly_eur": "13.8080",
-      "obs_key": "apple_tv:standard:US:web:month",
-      "observed_at": "2026-12-03T03:24:16.882835Z",
-      "plan_id": "standard",
-      "plan_label_raw": "Apple TV",
+      "monthly_equiv": "9.99",
+      "monthly_eur": "9.1820",
+      "obs_key": "hbo_max:premium:AR:ios_iap:month",
+      "observed_at": "2026-12-10T03:26:01.566346Z",
+      "plan_id": "premium",
+      "plan_label_raw": "Platino Mensual",
       "reused": false,
-      "service_id": "apple_tv",
+      "service_id": "hbo_max",
       "source_kind": "official",
-      "source_url": "https://www.apple.com/apple-tv/",
+      "source_url": "https://apps.apple.com/ar/app/hbo-max-ve-tv-y-pel%C3%ADculas/id1666653815",
       "status": "quarantined",
-      "vat_included": false
+      "vat_included": null
     },
-    "obs_key": "apple_tv:standard:US:web:month",
+    "obs_key": "hbo_max:premium:AR:ios_iap:month",
     "previous": {
-      "adapter_id": "apple_marketing",
+      "adapter_id": "appstore_iap",
       "amount": "6.99",
       "billing_period": "month",
-      "channel": "web",
+      "channel": "ios_iap",
       "confidence": 0.9,
-      "country": "US",
+      "country": "AR",
       "currency": "USD",
       "extraction": "parser",
       "first_seen": "2026-10-15",
       "flags": [
-        "apple_billing"
+        "iap_maybe_marked_up"
       ],
-      "last_changed": "2026-11-22",
+      "last_changed": "2026-10-15",
       "monthly_equiv": "6.99",
-      "obs_key": "apple_tv:standard:US:web:month",
-      "plan_id": "standard",
-      "plan_label_raw": "Apple TV",
-      "service_id": "apple_tv",
+      "obs_key": "hbo_max:premium:AR:ios_iap:month",
+      "plan_id": "premium",
+      "plan_label_raw": "Platino Mensual",
+      "service_id": "hbo_max",
       "source_kind": "official",
-      "source_url": "https://www.apple.com/apple-tv/",
+      "source_url": "https://apps.apple.com/ar/app/hbo-max-ve-tv-y-pel%C3%ADculas/id1666653815",
       "status": "accepted",
-      "vat_included": false
+      "vat_included": null
+    },
+    "rule": "big_change",
+    "rules": [
+      "big_change"
+    ]
+  },
+  {
+    "current": {
+      "adapter_id": "appstore_iap",
+      "amount": "83.99",
+      "billing_period": "year",
+      "channel": "ios_iap",
+      "confidence": 0.9,
+      "content_hash": "55794d4a6b084796",
+      "country": "AR",
+      "currency": "USD",
+      "evidence_snippet": "Platino Anual USD 83.99",
+      "extraction": "parser",
+      "flags": [
+        "iap_maybe_marked_up",
+        "big_change"
+      ],
+      "monthly_equiv": "7.00",
+      "monthly_eur": "6.4338",
+      "obs_key": "hbo_max:premium:AR:ios_iap:year",
+      "observed_at": "2026-12-10T03:26:01.566346Z",
+      "plan_id": "premium",
+      "plan_label_raw": "Platino Anual",
+      "reused": false,
+      "service_id": "hbo_max",
+      "source_kind": "official",
+      "source_url": "https://apps.apple.com/ar/app/hbo-max-ve-tv-y-pel%C3%ADculas/id1666653815",
+      "status": "quarantined",
+      "vat_included": null
+    },
+    "obs_key": "hbo_max:premium:AR:ios_iap:year",
+    "previous": {
+      "adapter_id": "appstore_iap",
+      "amount": "58.99",
+      "billing_period": "year",
+      "channel": "ios_iap",
+      "confidence": 0.9,
+      "country": "AR",
+      "currency": "USD",
+      "extraction": "parser",
+      "first_seen": "2026-10-15",
+      "flags": [
+        "iap_maybe_marked_up"
+      ],
+      "last_changed": "2026-10-15",
+      "monthly_equiv": "4.92",
+      "obs_key": "hbo_max:premium:AR:ios_iap:year",
+      "plan_id": "premium",
+      "plan_label_raw": "Platino Anual",
+      "service_id": "hbo_max",
+      "source_kind": "official",
+      "source_url": "https://apps.apple.com/ar/app/hbo-max-ve-tv-y-pel%C3%ADculas/id1666653815",
+      "status": "accepted",
+      "vat_included": null
+    },
+    "rule": "big_change",
+    "rules": [
+      "big_change"
+    ]
+  },
+  {
+    "current": {
+      "adapter_id": "appstore_iap",
+      "amount": "83.90",
+      "billing_period": "year",
+      "channel": "ios_iap",
+      "confidence": 0.9,
+      "content_hash": "4f2d02e5557416f8",
+      "country": "EC",
+      "currency": "USD",
+      "evidence_snippet": "Platino Anual USD 83.90",
+      "extraction": "parser",
+      "flags": [
+        "iap_maybe_marked_up",
+        "big_change"
+      ],
+      "monthly_equiv": "6.99",
+      "monthly_eur": "6.4246",
+      "obs_key": "hbo_max:premium:EC:ios_iap:year",
+      "observed_at": "2026-12-10T03:26:13.611351Z",
+      "plan_id": "premium",
+      "plan_label_raw": "Platino Anual",
+      "reused": false,
+      "service_id": "hbo_max",
+      "source_kind": "official",
+      "source_url": "https://apps.apple.com/ec/app/hbo-max-ve-tv-y-pel%C3%ADculas/id1666653815",
+      "status": "quarantined",
+      "vat_included": true
+    },
+    "obs_key": "hbo_max:premium:EC:ios_iap:year",
+    "previous": {
+      "adapter_id": "appstore_iap",
+      "amount": "59.90",
+      "billing_period": "year",
+      "channel": "ios_iap",
+      "confidence": 0.9,
+      "country": "EC",
+      "currency": "USD",
+      "extraction": "parser",
+      "first_seen": "2026-10-17",
+      "flags": [
+        "iap_maybe_marked_up"
+      ],
+      "last_changed": "2026-10-17",
+      "monthly_equiv": "4.99",
+      "obs_key": "hbo_max:premium:EC:ios_iap:year",
+      "plan_id": "premium",
+      "plan_label_raw": "Platino Anual",
+      "service_id": "hbo_max",
+      "source_kind": "official",
+      "source_url": "https://apps.apple.com/ec/app/hbo-max-ve-tv-y-pel%C3%ADculas/id1666653815",
+      "status": "accepted",
+      "vat_included": true
+    },
+    "rule": "big_change",
+    "rules": [
+      "big_change"
+    ]
+  },
+  {
+    "current": {
+      "adapter_id": "appstore_iap",
+      "amount": "20.99",
+      "billing_period": "quarter",
+      "channel": "ios_iap",
+      "confidence": 0.9,
+      "content_hash": "55794d4a6b084796",
+      "country": "AR",
+      "currency": "USD",
+      "evidence_snippet": "Antes Estándar Trimestral USD 20.99",
+      "extraction": "parser",
+      "flags": [
+        "iap_maybe_marked_up",
+        "big_change"
+      ],
+      "monthly_equiv": "7.00",
+      "monthly_eur": "6.4338",
+      "obs_key": "hbo_max:standard:AR:ios_iap:quarter",
+      "observed_at": "2026-12-10T03:26:01.566346Z",
+      "plan_id": "standard",
+      "plan_label_raw": "Antes Estándar Trimestral",
+      "reused": false,
+      "service_id": "hbo_max",
+      "source_kind": "official",
+      "source_url": "https://apps.apple.com/ar/app/hbo-max-ve-tv-y-pel%C3%ADculas/id1666653815",
+      "status": "quarantined",
+      "vat_included": null
+    },
+    "obs_key": "hbo_max:standard:AR:ios_iap:quarter",
+    "previous": {
+      "adapter_id": "appstore_iap",
+      "amount": "15.49",
+      "billing_period": "quarter",
+      "channel": "ios_iap",
+      "confidence": 0.9,
+      "country": "AR",
+      "currency": "USD",
+      "extraction": "parser",
+      "first_seen": "2026-10-15",
+      "flags": [
+        "iap_maybe_marked_up"
+      ],
+      "last_changed": "2026-10-15",
+      "monthly_equiv": "5.16",
+      "obs_key": "hbo_max:standard:AR:ios_iap:quarter",
+      "plan_id": "standard",
+      "plan_label_raw": "Antes Estándar Trimestral",
+      "service_id": "hbo_max",
+      "source_kind": "official",
+      "source_url": "https://apps.apple.com/ar/app/hbo-max-ve-tv-y-pel%C3%ADculas/id1666653815",
+      "status": "accepted",
+      "vat_included": null
     },
     "rule": "big_change",
     "rules": [
@@ -297,36 +415,166 @@
   {
     "current": {
       "adapter_id": "spotify_premium",
-      "amount": "1390",
-      "billing_period": "year",
+      "amount": "179.99",
+      "billing_period": "month",
       "channel": "web",
       "confidence": 0.7,
-      "content_hash": "a62318de6ce8d014",
-      "country": "IN",
-      "currency": "INR",
-      "evidence_snippet": "Premium\nStandard\nPay once in advance, top up when you want. Does not auto-renew.\n₹1,390 for 1 year",
+      "content_hash": "17dd94940c2b5117",
+      "country": "ZA",
+      "currency": "ZAR",
+      "evidence_snippet": "Premium\nPlatinum\nR 179,99 / month",
       "extraction": "llm",
       "flags": [
         "llm_new_key"
       ],
-      "monthly_equiv": "115.83",
-      "monthly_eur": "1.1474",
-      "obs_key": "spotify:individual:IN:web:year",
-      "observed_at": "2026-12-03T03:49:21.821091Z",
+      "monthly_equiv": "179.99",
+      "monthly_eur": "9.5082",
+      "obs_key": "spotify:family:ZA:web:month",
+      "observed_at": "2026-12-10T03:48:38.187400Z",
+      "plan_id": "family",
+      "plan_label_raw": "Premium Platinum",
+      "reused": false,
+      "service_id": "spotify",
+      "source_kind": "official",
+      "source_url": "https://www.spotify.com/za-en/premium/",
+      "status": "quarantined",
+      "vat_included": true
+    },
+    "obs_key": "spotify:family:ZA:web:month",
+    "previous": null,
+    "rule": "llm_new_key",
+    "rules": [
+      "llm_new_key"
+    ]
+  },
+  {
+    "current": {
+      "adapter_id": "spotify_premium",
+      "amount": "209",
+      "billing_period": "quarter",
+      "channel": "web",
+      "confidence": 0.7,
+      "content_hash": "17dd94940c2b5117",
+      "country": "ZA",
+      "currency": "ZAR",
+      "evidence_snippet": "R 209 for 3 months Equivalent to R 69,67 per month",
+      "extraction": "llm",
+      "flags": [
+        "llm_new_key"
+      ],
+      "monthly_equiv": "69.67",
+      "monthly_eur": "3.6804",
+      "obs_key": "spotify:individual:ZA:web:quarter",
+      "observed_at": "2026-12-10T03:48:38.187371Z",
       "plan_id": "individual",
       "plan_label_raw": "Premium Standard",
       "reused": false,
       "service_id": "spotify",
       "source_kind": "official",
-      "source_url": "https://www.spotify.com/in-en/premium/",
+      "source_url": "https://www.spotify.com/za-en/premium/",
       "status": "quarantined",
       "vat_included": true
     },
-    "obs_key": "spotify:individual:IN:web:year",
+    "obs_key": "spotify:individual:ZA:web:quarter",
     "previous": null,
     "rule": "llm_new_key",
     "rules": [
       "llm_new_key"
+    ]
+  },
+  {
+    "current": {
+      "adapter_id": "spotify_premium",
+      "amount": "419",
+      "billing_period": "year",
+      "channel": "web",
+      "confidence": 0.7,
+      "content_hash": "17dd94940c2b5117",
+      "country": "ZA",
+      "currency": "ZAR",
+      "evidence_snippet": "R 419 for 6 months Equivalent to R 69,84 per month",
+      "extraction": "llm",
+      "flags": [
+        "llm_new_key"
+      ],
+      "monthly_equiv": "34.92",
+      "monthly_eur": "1.8447",
+      "obs_key": "spotify:individual:ZA:web:year",
+      "observed_at": "2026-12-10T03:48:38.187386Z",
+      "plan_id": "individual",
+      "plan_label_raw": "Premium Standard",
+      "reused": false,
+      "service_id": "spotify",
+      "source_kind": "official",
+      "source_url": "https://www.spotify.com/za-en/premium/",
+      "status": "quarantined",
+      "vat_included": true
+    },
+    "obs_key": "spotify:individual:ZA:web:year",
+    "previous": null,
+    "rule": "llm_new_key",
+    "rules": [
+      "llm_new_key"
+    ]
+  },
+  {
+    "current": {
+      "adapter_id": "appstore_iap",
+      "amount": "10.49",
+      "billing_period": "month",
+      "channel": "ios_iap",
+      "confidence": 0.9,
+      "content_hash": "e61ddd2bf36a6f34",
+      "country": "LU",
+      "currency": "EUR",
+      "evidence_snippet": "YouTube Premium 10,49 €",
+      "extraction": "parser",
+      "flags": [
+        "iap_maybe_marked_up",
+        "iap_duplicate",
+        "big_change"
+      ],
+      "monthly_equiv": "10.49",
+      "monthly_eur": "10.4900",
+      "obs_key": "youtube_premium:individual:LU:ios_iap:month",
+      "observed_at": "2026-12-10T03:18:26.745759Z",
+      "plan_id": "individual",
+      "plan_label_raw": "YouTube Premium",
+      "reused": false,
+      "service_id": "youtube_premium",
+      "source_kind": "official",
+      "source_url": "https://apps.apple.com/lu/app/youtube/id544007664",
+      "status": "quarantined",
+      "vat_included": true
+    },
+    "obs_key": "youtube_premium:individual:LU:ios_iap:month",
+    "previous": {
+      "adapter_id": "appstore_iap",
+      "amount": "21.99",
+      "billing_period": "month",
+      "channel": "ios_iap",
+      "confidence": 0.9,
+      "country": "LU",
+      "currency": "EUR",
+      "extraction": "parser",
+      "first_seen": "2026-10-17",
+      "flags": [
+        "iap_maybe_marked_up"
+      ],
+      "last_changed": "2026-10-17",
+      "monthly_equiv": "21.99",
+      "obs_key": "youtube_premium:individual:LU:ios_iap:month",
+      "plan_id": "individual",
+      "plan_label_raw": "YouTube Premium",
+      "service_id": "youtube_premium",
+      "source_kind": "official",
+      "source_url": "https://apps.apple.com/lu/app/youtube/id544007664",
+      "status": "accepted",
+      "vat_included": true
+    },
+    "rule": "big_change",
+    "rules": [
+      "big_change"
     ]
   }
 ]
