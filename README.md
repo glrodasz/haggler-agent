@@ -156,6 +156,11 @@ own) without overriding variables already set in the environment; `adk web agent
 from the repo root. In `.env.example` both LLM options are commented out: with neither, the LLM
 fallback is off; with both, google-genai ignores `GOOGLE_API_KEY` and calls Vertex AI.
 
+In production the prices job calls Vertex AI by default. Setting the repository variable
+`HAGGLER_LLM_BACKEND=ai-studio` moves it to a Google AI Studio key (the `GEMINI_API_KEY` secret),
+which is free on the AI Studio free tier; the job then spaces its model calls (`HAGGLER_LLM_RPM`).
+The research job stays on Vertex AI because the free tier has no Google Search grounding.
+
 </details>
 
 Deploying your own instance to GCP and GitHub Pages is covered step by step in

@@ -111,10 +111,40 @@ jobs:
           # Optional repository variable. --set-env-vars replaces every variable on each deploy,
           # so settings changed by hand with "gcloud run jobs update" would not survive.
           EXTRACT_MODEL: ${{ vars.HAGGLER_EXTRACT_MODEL }}
+          # Where the prices job calls Gemini: "vertex" (default; billed to the GCP project) or
+          # "ai-studio" (the GEMINI_API_KEY secret; free when that key's project has no billing).
+          LLM_BACKEND: ${{ vars.HAGGLER_LLM_BACKEND }}
+          LLM_RPM: ${{ vars.HAGGLER_LLM_RPM }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
-          env_vars="HAGGLER_STORE=gcs,HAGGLER_GCS_BUCKET=${GCS_BUCKET},GOOGLE_GENAI_USE_ENTERPRISE=1"
-          env_vars="${env_vars},HAGGLER_SCHEDULE_GATE=1"
-          env_vars="${env_vars},GOOGLE_CLOUD_PROJECT=${PROJECT_ID},GOOGLE_CLOUD_LOCATION=global"
+          env_vars="HAGGLER_STORE=gcs,HAGGLER_GCS_BUCKET=${GCS_BUCKET}"
+          case "${LLM_BACKEND:-vertex}" in
+            vertex)
+              env_vars="${env_vars},GOOGLE_GENAI_USE_ENTERPRISE=1"
+              env_vars="${env_vars},HAGGLER_SCHEDULE_GATE=1"
+              env_vars="${env_vars},GOOGLE_CLOUD_PROJECT=${PROJECT_ID},GOOGLE_CLOUD_LOCATION=global"
+              ;;
+            ai-studio)
+              case "${GEMINI_API_KEY}" in
+                "" | *[!A-Za-z0-9_-]*)
+                  echo "::error title=deploy-job::HAGGLER_LLM_BACKEND=ai-studio needs the GEMINI_API_KEY secret (a Google AI Studio key). See docs/SETUP.md."
+                  exit 1
+                  ;;
+              esac
+              # The free tier allows few requests per minute: the job spaces its model calls.
+              case "${LLM_RPM}" in
+                "" | *[!0-9]*) LLM_RPM=10 ;;
+              esac
+              # GOOGLE_CLOUD_PROJECT stays for Cloud Storage; without the Vertex switch
+              # google-genai uses the key.
+              env_vars="${env_vars},HAGGLER_SCHEDULE_GATE=1,GOOGLE_CLOUD_PROJECT=${PROJECT_ID}"
+              env_vars="${env_vars},GOOGLE_API_KEY=${GEMINI_API_KEY},HAGGLER_LLM_RPM=${LLM_RPM}"
+              ;;
+            *)
+              echo "::error title=deploy-job::HAGGLER_LLM_BACKEND must be \"vertex\" or \"ai-studio\", not \"${LLM_BACKEND}\"."
+              exit 1
+              ;;
+          esac
           if [ -n "${EXTRACT_MODEL}" ]; then
             env_vars="${env_vars},HAGGLER_EXTRACT_MODEL=${EXTRACT_MODEL}"
           fi
@@ -137,6 +167,7 @@ jobs:
             echo ""
             echo "- Job: \`${JOB_NAME}\` (${REGION})"
             echo "- Imagen: \`${IMAGE}\`"
+            echo "- Gemini: \`${LLM_BACKEND:-vertex}\`"
             echo "- Ejecutar ahora: \`gcloud run jobs execute ${JOB_NAME} --region ${REGION} --update-env-vars HAGGLER_SCHEDULE_GATE=0 --wait\`"
           } >> "$GITHUB_STEP_SUMMARY"
 
@@ -149,6 +180,8 @@ jobs:
           RESEARCH_MAX_BUNDLES: ${{ vars.HAGGLER_RESEARCH_MAX_BUNDLES }}
           BUNDLE_WATCH_MAX_PAGES: ${{ vars.HAGGLER_BUNDLE_WATCH_MAX_PAGES }}
         run: |
+          # Always Vertex AI, whatever HAGGLER_LLM_BACKEND says: the AI Studio free tier has no
+          # Google Search grounding on Gemini 3, and research is nothing without it.
           env_vars="HAGGLER_STORE=gcs,HAGGLER_GCS_BUCKET=${GCS_BUCKET},GOOGLE_GENAI_USE_ENTERPRISE=1"
           env_vars="${env_vars},HAGGLER_SCHEDULE_GATE=1"
           env_vars="${env_vars},GOOGLE_CLOUD_PROJECT=${PROJECT_ID},GOOGLE_CLOUD_LOCATION=global"
