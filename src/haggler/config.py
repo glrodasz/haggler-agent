@@ -69,6 +69,9 @@ class Settings:
         default_factory=lambda: _env_int("HAGGLER_MAX_ADJUDICATIONS", 15)
     )
     llm_concurrency: int = field(default_factory=lambda: _env_int("HAGGLER_LLM_CONCURRENCY", 4))
+    # Model requests per minute the prices job may send, spaced evenly; 0 = no pacing. The AI
+    # Studio free tier allows few requests per minute, far below what llm_concurrency reaches.
+    llm_rpm: float = field(default_factory=lambda: _env_float("HAGGLER_LLM_RPM", 0.0))
     # Model requests per run, enforced by the pipeline itself (so adk web/run honour it too);
     # 0 or less turns the LLM off.
     max_llm_calls: int = field(default_factory=lambda: _env_int("HAGGLER_MAX_LLM_CALLS", 150))
