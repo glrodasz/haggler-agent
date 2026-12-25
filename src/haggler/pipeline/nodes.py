@@ -1483,8 +1483,8 @@ def build_workflow(deps: Deps) -> Workflow:
     settings = deps.settings
 
     # The budget lives in the run buffer (plan_tasks resets it): look it up on every call.
-    def _before_model(callback_context: Any, llm_request: Any) -> None:
-        return deps.buffer.budget.before_model(callback_context, llm_request)
+    async def _before_model(callback_context: Any, llm_request: Any) -> None:
+        return await deps.buffer.budget.before_model_paced(callback_context, llm_request)
 
     def _after_model(callback_context: Any, llm_response: Any) -> None:
         return deps.buffer.budget.after_model(callback_context, llm_response)

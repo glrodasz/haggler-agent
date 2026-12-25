@@ -93,6 +93,38 @@ def test_budget_counts_calls_and_refuses_past_the_cap() -> None:
     assert budget.calls == 1
 
 
+async def test_budget_paces_requests_to_the_rpm(monkeypatch: pytest.MonkeyPatch) -> None:
+    clock = {"now": 100.0}
+    waits: list[float] = []
+
+    async def fake_sleep(seconds: float) -> None:
+        waits.append(seconds)
+
+    monkeypatch.setattr("haggler.llm.budget.time.monotonic", lambda: clock["now"])
+    monkeypatch.setattr("haggler.llm.budget.asyncio.sleep", fake_sleep)
+    budget = LlmBudget(max_calls=3, rpm=10)  # one request every 6 s
+    await budget.before_model_paced(None, None)  # the first leaves at once
+    await budget.before_model_paced(None, None)
+    clock["now"] = 110.0
+    await budget.before_model_paced(None, None)
+    assert waits == [6.0, 2.0]
+    # A request the budget refuses never waits for a slot.
+    with pytest.raises(LlmBudgetExceededError):
+        await budget.before_model_paced(None, None)
+    assert waits == [6.0, 2.0] and budget.calls == 3
+
+
+async def test_budget_without_rpm_never_waits(monkeypatch: pytest.MonkeyPatch) -> None:
+    async def no_sleep(seconds: float) -> None:
+        raise AssertionError("paced without HAGGLER_LLM_RPM")
+
+    monkeypatch.setattr("haggler.llm.budget.asyncio.sleep", no_sleep)
+    budget = LlmBudget(max_calls=5)
+    for _ in range(5):
+        await budget.before_model_paced(None, None)
+    assert budget.calls == 5
+
+
 def test_budget_query_cap_refuses_the_next_request() -> None:
     budget = LlmBudget(max_calls=10, max_queries=2)
     ctx = SimpleNamespace(node_path="w@1/n@1/agent@job_a")

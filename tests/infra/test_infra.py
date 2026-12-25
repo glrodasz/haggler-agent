@@ -703,6 +703,113 @@ def test_deploy_job_passes_the_bundle_settings_only_when_set(tmp_path: Path) -> 
     assert "::warning" not in stdout
 
 
+def _run_prices_deploy(
+    tmp_path: Path, **variables: str
+) -> tuple[subprocess.CompletedProcess[str], list[str], str]:
+    """Runs the real prices deploy step with a fake `gcloud`; returns the step's result, its
+    --set-env-vars entries (empty when gcloud was never called) and the job summary."""
+    script = step(load("deploy-job.yml"), "deploy", "Deploy Cloud Run Job")["run"]
+    record = tmp_path / "gcloud-args.txt"
+    gcloud = 'for a in "$@"; do echo "$a"; done > "$GCLOUD_RECORD"\n'
+    bin_dir = _fake_bin(tmp_path, "gcloud", gcloud)
+    summary = tmp_path / "summary.md"
+    result = _bash(
+        script,
+        tmp_path,
+        {
+            "PATH": f"{bin_dir}{os.pathsep}{os.environ['PATH']}",
+            "GCLOUD_RECORD": str(record),
+            "GITHUB_STEP_SUMMARY": str(summary),
+            "GITHUB_SHA": "0123456789abcdef",
+            "IMAGE": "europe-north2-docker.pkg.dev/p/haggler/haggler:0123",
+            "JOB_NAME": "haggler-daily",
+            "PROJECT_ID": "p",
+            "REGION": "europe-north2",
+            "JOB_SA": "haggler-job@p.iam.gserviceaccount.com",
+            "GCS_BUCKET": "p-haggler-data",
+            "EXTRACT_MODEL": "",
+            "LLM_BACKEND": "",
+            "LLM_RPM": "",
+            "GEMINI_API_KEY": "",
+            **variables,
+        },
+    )
+    env_vars: list[str] = []
+    if record.exists():
+        args = record.read_text().splitlines()
+        env_vars = args[args.index("--set-env-vars") + 1].split(",")
+    return result, env_vars, summary.read_text() if summary.exists() else ""
+
+
+VERTEX_ENV = [
+    "HAGGLER_STORE=gcs",
+    "HAGGLER_GCS_BUCKET=p-haggler-data",
+    "GOOGLE_GENAI_USE_ENTERPRISE=1",
+    "HAGGLER_SCHEDULE_GATE=1",
+    "GOOGLE_CLOUD_PROJECT=p",
+    "GOOGLE_CLOUD_LOCATION=global",
+]
+
+
+@pytest.mark.skipif(shutil.which("bash") is None, reason="bash not installed")
+@pytest.mark.parametrize("backend", ["", "vertex"])
+def test_deploy_job_prices_job_calls_vertex_by_default(tmp_path: Path, backend: str) -> None:
+    # The GEMINI_API_KEY secret exists for probe.yml: its presence alone must not switch prod.
+    result, env_vars, summary = _run_prices_deploy(
+        tmp_path, LLM_BACKEND=backend, GEMINI_API_KEY="AIzaKey_1-x"
+    )
+    assert result.returncode == 0, result.stderr
+    assert env_vars == VERTEX_ENV
+    assert "- Gemini: `vertex`" in summary
+
+
+@pytest.mark.skipif(shutil.which("bash") is None, reason="bash not installed")
+def test_deploy_job_prices_job_switches_to_the_ai_studio_key(tmp_path: Path) -> None:
+    result, env_vars, summary = _run_prices_deploy(
+        tmp_path, LLM_BACKEND="ai-studio", GEMINI_API_KEY="AIzaKey_1-x", EXTRACT_MODEL="m"
+    )
+    assert result.returncode == 0, result.stderr
+    assert env_vars == [
+        "HAGGLER_STORE=gcs",
+        "HAGGLER_GCS_BUCKET=p-haggler-data",
+        "HAGGLER_SCHEDULE_GATE=1",
+        "GOOGLE_CLOUD_PROJECT=p",
+        "GOOGLE_API_KEY=AIzaKey_1-x",
+        # Paced for the free tier unless HAGGLER_LLM_RPM says otherwise.
+        "HAGGLER_LLM_RPM=10",
+        "HAGGLER_EXTRACT_MODEL=m",
+    ]
+    assert "- Gemini: `ai-studio`" in summary
+    assert "AIzaKey_1-x" not in summary + result.stdout
+
+    _, env_vars, _ = _run_prices_deploy(
+        tmp_path, LLM_BACKEND="ai-studio", GEMINI_API_KEY="AIzaKey_1-x", LLM_RPM="4"
+    )
+    assert "HAGGLER_LLM_RPM=4" in env_vars
+
+
+@pytest.mark.skipif(shutil.which("bash") is None, reason="bash not installed")
+@pytest.mark.parametrize(
+    ("backend", "key"),
+    [("ai-studio", ""), ("ai-studio", "k,HAGGLER_STORE=local"), ("openai", "AIzaKey")],
+)
+def test_deploy_job_refuses_a_backend_it_cannot_configure(
+    tmp_path: Path, backend: str, key: str
+) -> None:
+    result, env_vars, _ = _run_prices_deploy(tmp_path, LLM_BACKEND=backend, GEMINI_API_KEY=key)
+    assert result.returncode == 1
+    assert "::error title=deploy-job::" in result.stdout
+    assert env_vars == []  # nothing was deployed
+    assert not key or key not in result.stdout
+
+
+def test_deploy_job_keeps_research_on_vertex() -> None:
+    # The AI Studio free tier has no Google Search grounding on Gemini 3.
+    research = step(load("deploy-job.yml"), "deploy", "Deploy research Cloud Run Job")
+    assert "GOOGLE_GENAI_USE_ENTERPRISE=1" in research["run"]
+    assert "${LLM_BACKEND" not in research["run"] and "GEMINI_API_KEY" not in str(research)
+
+
 @pytest.mark.skipif(shutil.which("bash") is None, reason="bash not installed")
 @pytest.mark.parametrize("value", ["two", "2,HAGGLER_STORE=local", "-1", "2.5", " 2"])
 def test_deploy_job_skips_a_bundle_setting_that_is_not_a_whole_number(
