@@ -156,7 +156,9 @@ Opcionales:
 | `HAGGLER_RESEARCH_MODEL` | variable | modelo Gemini con Google Search del job de investigación (por defecto `gemini-3-flash-preview`; el probe `mode=research` lista los disponibles) |
 | `HAGGLER_RESEARCH_MAX_BUNDLES` | variable | paquetes que el agente investiga por corrida (por defecto 2; §14); `deploy-job.yml` lo pasa al job de investigación si es un número entero |
 | `HAGGLER_BUNDLE_WATCH_MAX_PAGES` | variable | URL distintas que el vigilante de paquetes lee por corrida (por defecto 80; §14); igual que la anterior |
-| `GEMINI_API_KEY` | **secreto** | clave de Google AI Studio, solo para `probe.yml` en `mode=full` y `mode=research` (sin ella el probe corre sin LLM) |
+| `HAGGLER_LLM_BACKEND` | variable | dónde llama a Gemini el job de precios: `vertex` (por defecto, facturado al proyecto de GCP) o `ai-studio` (usa el secreto `GEMINI_API_KEY`; gratis si el proyecto de esa clave no tiene facturación). El cambio se aplica en el siguiente `deploy-job`. El job de investigación sigue siempre en Vertex AI: la capa gratuita de AI Studio no ofrece Google Search en Gemini 3 |
+| `HAGGLER_LLM_RPM` | variable | solo con `ai-studio`: llamadas al modelo por minuto del job de precios (por defecto 10; la capa gratuita de `gemini-3.1-flash-lite` permite unas 15 por minuto y 500 al día, ver los límites vigentes en AI Studio) |
+| `GEMINI_API_KEY` | **secreto** | clave de Google AI Studio para `probe.yml` en `mode=full` y `mode=research` (sin ella el probe corre sin LLM) y, con `HAGGLER_LLM_BACKEND=ai-studio`, para el job de precios (queda como variable de entorno del Cloud Run Job) |
 
 Mientras falten variables, `deploy-job.yml` y el paso de sync de `publish.yml` no fallan: dejan un
 aviso (*notice*) en el run y se saltan los pasos de GCP. Lo mismo ocurre si se lanzan desde una
@@ -343,7 +345,7 @@ verificar en la calculadora de GCP:
 | Cloud Scheduler | 1 job | 0 (3 jobs gratis por cuenta de facturación) |
 | Cloud Storage | `raw/` 90 días + snapshots, ~1–3 GB | < 0,10 USD |
 | Artifact Registry | ≤ 5 imágenes (~1 GB) | ~0,05–0,10 USD (0,5 GB gratis) |
-| Vertex AI (Gemini flash-lite) | fallback ≤ 150 llamadas por corrida, típico ~0 | 0–1,5 USD (tope de diseño ≈ 0,10 USD por corrida) |
+| Vertex AI (Gemini flash-lite) | fallback ≤ 150 llamadas por corrida, típico 60–75 (dic. 2026) | < 1 USD (≈ 0,10–0,20 USD por corrida); 0 con `HAGGLER_LLM_BACKEND=ai-studio` y una clave de la capa gratuita |
 | Vertex AI (Gemini flash + Google Search) | investigación cada 4 semanas: ≤ 40 llamadas y ≤ 200 consultas de búsqueda por corrida, tope de 1 500 consultas/mes | tokens < 1 USD; las consultas de *grounding* tienen una cuota gratuita mensual (5 000 en Gemini 3) y luego se facturan (~14 USD por 1 000): con los topes por defecto, ~0 |
 | Cloud Logging | pocos MB | 0 (50 GiB gratis) |
 | GitHub Actions / Pages | repo público | 0 |

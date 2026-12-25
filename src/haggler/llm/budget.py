@@ -8,6 +8,8 @@ with google_search, the grounding metadata (queries, sources) plus token usage.
 
 from __future__ import annotations
 
+import asyncio
+import time
 from dataclasses import dataclass, field
 from typing import Any
 
@@ -55,12 +57,16 @@ class LlmBudget:
     max_queries: int | None = None
     calls_setting: str = "HAGGLER_MAX_LLM_CALLS"
     queries_setting: str = "max search queries"
+    # Requests per minute, spaced evenly by before_model_paced (0 or less = no pacing).
+    rpm: float = 0.0
     calls: int = 0
     queries: int = 0
     # Agent run id -> finish reason of its last model answer.
     finish_reasons: dict[str, str | None] = field(default_factory=dict)
     # Agent run id -> one record per model answer (retries under the same run id append).
     grounding: dict[str, list[GroundingRecord]] = field(default_factory=dict)
+    # Monotonic time of the next free request slot.
+    _next_slot: float = field(default=0.0, repr=False)
 
     def before_model(self, callback_context: Any, llm_request: Any) -> None:
         """before_model_callback: runs once per model attempt, before ADK sends it."""
@@ -75,6 +81,19 @@ class LlmBudget:
                 reason=SKIP_MAX_QUERIES,
             )
         self.calls += 1
+        return None
+
+    async def before_model_paced(self, callback_context: Any, llm_request: Any) -> None:
+        """before_model, then a wait for this request's slot: requests leave at least 60/rpm
+        seconds apart however many jobs run at once. A request the budget refuses never waits."""
+        self.before_model(callback_context, llm_request)
+        if self.rpm <= 0:
+            return None
+        now = time.monotonic()
+        slot = max(now, self._next_slot)
+        self._next_slot = slot + 60.0 / self.rpm
+        if slot > now:
+            await asyncio.sleep(slot - now)
         return None
 
     def after_model(self, callback_context: Any, llm_response: Any) -> None:

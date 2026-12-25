@@ -88,7 +88,9 @@ class Deps:
         return self.now().date()
 
     def reset_buffer(self) -> RunBuffer:
-        self.buffer = RunBuffer(budget=LlmBudget(max_calls=self.settings.max_llm_calls))
+        self.buffer = RunBuffer(
+            budget=LlmBudget(max_calls=self.settings.max_llm_calls, rpm=self.settings.llm_rpm)
+        )
         return self.buffer
 
     async def aclose(self) -> None:
