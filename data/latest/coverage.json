@@ -1315,9 +1315,9 @@
     "adapter_id": "apple_marketing",
     "channel": "web",
     "country": "ID",
-    "failing_since": null,
+    "failing_since": "2026-12-17",
     "service_id": "apple_one",
-    "status": "ok"
+    "status": "failed"
   },
   {
     "adapter_id": "apple_marketing",
@@ -1467,9 +1467,9 @@
     "adapter_id": "apple_marketing",
     "channel": "web",
     "country": "PH",
-    "failing_since": null,
+    "failing_since": "2026-12-17",
     "service_id": "apple_one",
-    "status": "ok"
+    "status": "failed"
   },
   {
     "adapter_id": "apple_marketing",
@@ -1595,16 +1595,16 @@
     "adapter_id": "apple_marketing",
     "channel": "web",
     "country": "VN",
+    "failing_since": "2026-12-17",
+    "service_id": "apple_one",
+    "status": "failed"
+  },
+  {
+    "adapter_id": "apple_marketing",
+    "channel": "web",
+    "country": "ZA",
     "failing_since": null,
     "service_id": "apple_one",
-    "status": "ok"
-  },
-  {
-    "adapter_id": "apple_marketing",
-    "channel": "web",
-    "country": "ZA",
-    "failing_since": null,
-    "service_id": "apple_one",
     "status": "not_available"
   },
   {
@@ -1851,9 +1851,9 @@
     "adapter_id": "apple_marketing",
     "channel": "web",
     "country": "ID",
-    "failing_since": null,
+    "failing_since": "2026-12-17",
     "service_id": "apple_tv",
-    "status": "ok"
+    "status": "failed"
   },
   {
     "adapter_id": "apple_marketing",
@@ -2003,9 +2003,9 @@
     "adapter_id": "apple_marketing",
     "channel": "web",
     "country": "PH",
-    "failing_since": null,
+    "failing_since": "2026-12-17",
     "service_id": "apple_tv",
-    "status": "ok"
+    "status": "failed"
   },
   {
     "adapter_id": "apple_marketing",
@@ -2131,9 +2131,9 @@
     "adapter_id": "apple_marketing",
     "channel": "web",
     "country": "VN",
-    "failing_since": null,
+    "failing_since": "2026-12-17",
     "service_id": "apple_tv",
-    "status": "ok"
+    "status": "failed"
   },
   {
     "adapter_id": "apple_marketing",
@@ -2389,7 +2389,7 @@
     "country": "ID",
     "failing_since": null,
     "service_id": "canva",
-    "status": "ok"
+    "status": "partial"
   },
   {
     "adapter_id": "appstore_iap",
@@ -2509,7 +2509,7 @@
     "country": "NL",
     "failing_since": null,
     "service_id": "canva",
-    "status": "ok"
+    "status": "partial"
   },
   {
     "adapter_id": "appstore_iap",
@@ -2669,7 +2669,7 @@
     "country": "VN",
     "failing_since": null,
     "service_id": "canva",
-    "status": "ok"
+    "status": "partial"
   },
   {
     "adapter_id": "appstore_iap",
@@ -4475,9 +4475,9 @@
     "adapter_id": "appstore_iap",
     "channel": "ios_iap",
     "country": "FR",
-    "failing_since": "2026-12-10",
+    "failing_since": null,
     "service_id": "deezer",
-    "status": "failed"
+    "status": "ok"
   },
   {
     "adapter_id": "appstore_iap",
@@ -4539,9 +4539,9 @@
     "adapter_id": "appstore_iap",
     "channel": "ios_iap",
     "country": "IE",
-    "failing_since": null,
+    "failing_since": "2026-12-24",
     "service_id": "deezer",
-    "status": "ok"
+    "status": "failed"
   },
   {
     "adapter_id": "appstore_iap",
@@ -4579,9 +4579,9 @@
     "adapter_id": "appstore_iap",
     "channel": "ios_iap",
     "country": "LU",
-    "failing_since": null,
+    "failing_since": "2026-12-24",
     "service_id": "deezer",
-    "status": "ok"
+    "status": "failed"
   },
   {
     "adapter_id": "appstore_iap",
@@ -4603,9 +4603,9 @@
     "adapter_id": "appstore_iap",
     "channel": "ios_iap",
     "country": "ME",
-    "failing_since": null,
+    "failing_since": "2026-12-17",
     "service_id": "deezer",
-    "status": "ok"
+    "status": "failed"
   },
   {
     "adapter_id": "appstore_iap",
@@ -4683,9 +4683,9 @@
     "adapter_id": "appstore_iap",
     "channel": "ios_iap",
     "country": "PH",
-    "failing_since": "2026-12-10",
+    "failing_since": null,
     "service_id": "deezer",
-    "status": "failed"
+    "status": "ok"
   },
   {
     "adapter_id": "appstore_iap",
@@ -4723,9 +4723,9 @@
     "adapter_id": "appstore_iap",
     "channel": "ios_iap",
     "country": "RO",
-    "failing_since": "2026-12-10",
+    "failing_since": null,
     "service_id": "deezer",
-    "status": "failed"
+    "status": "ok"
   },
   {
     "adapter_id": "appstore_iap",
@@ -4811,9 +4811,9 @@
     "adapter_id": "appstore_iap",
     "channel": "ios_iap",
     "country": "VN",
-    "failing_since": null,
+    "failing_since": "2026-12-24",
     "service_id": "deezer",
-    "status": "ok"
+    "status": "failed"
   },
   {
     "adapter_id": "appstore_iap",
@@ -4877,7 +4877,7 @@
     "country": "BO",
     "failing_since": null,
     "service_id": "disney_plus",
-    "status": "ok"
+    "status": "partial"
   },
   {
     "adapter_id": "appstore_iap",
@@ -5405,7 +5405,7 @@
     "country": "CL",
     "failing_since": null,
     "service_id": "duolingo",
-    "status": "partial"
+    "status": "ok"
   },
   {
     "adapter_id": "appstore_iap",
@@ -5421,7 +5421,7 @@
     "country": "CR",
     "failing_since": null,
     "service_id": "duolingo",
-    "status": "ok"
+    "status": "partial"
   },
   {
     "adapter_id": "appstore_iap",
@@ -5637,7 +5637,7 @@
     "country": "ME",
     "failing_since": null,
     "service_id": "duolingo",
-    "status": "ok"
+    "status": "partial"
   },
   {
     "adapter_id": "appstore_iap",
@@ -5685,7 +5685,7 @@
     "country": "NL",
     "failing_since": null,
     "service_id": "duolingo",
-    "status": "partial"
+    "status": "ok"
   },
   {
     "adapter_id": "appstore_iap",
@@ -5781,7 +5781,7 @@
     "country": "SI",
     "failing_since": null,
     "service_id": "duolingo",
-    "status": "ok"
+    "status": "partial"
   },
   {
     "adapter_id": "appstore_iap",
@@ -5853,7 +5853,7 @@
     "country": "ZA",
     "failing_since": null,
     "service_id": "duolingo",
-    "status": "partial"
+    "status": "ok"
   },
   {
     "adapter_id": "appstore_iap",
@@ -6651,9 +6651,9 @@
     "adapter_id": "appstore_iap",
     "channel": "ios_iap",
     "country": "IT",
-    "failing_since": null,
+    "failing_since": "2026-12-24",
     "service_id": "hbo_max",
-    "status": "ok"
+    "status": "failed"
   },
   {
     "adapter_id": "appstore_iap",
@@ -6667,9 +6667,9 @@
     "adapter_id": "appstore_iap",
     "channel": "ios_iap",
     "country": "LU",
-    "failing_since": null,
+    "failing_since": "2026-12-24",
     "service_id": "hbo_max",
-    "status": "ok"
+    "status": "failed"
   },
   {
     "adapter_id": "appstore_iap",
@@ -9059,7 +9059,7 @@
     "adapter_id": "amazon_prime",
     "channel": "web",
     "country": "BE",
-    "failing_since": "2026-12-10",
+    "failing_since": "2026-12-24",
     "service_id": "prime_video",
     "status": "failed"
   },
@@ -9139,9 +9139,9 @@
     "adapter_id": "amazon_prime",
     "channel": "web",
     "country": "NL",
-    "failing_since": "2026-12-10",
+    "failing_since": null,
     "service_id": "prime_video",
-    "status": "failed"
+    "status": "ok"
   },
   {
     "adapter_id": "amazon_prime",
@@ -9155,9 +9155,9 @@
     "adapter_id": "amazon_prime",
     "channel": "web",
     "country": "SE",
-    "failing_since": null,
+    "failing_since": "2026-12-17",
     "service_id": "prime_video",
-    "status": "ok"
+    "status": "failed"
   },
   {
     "adapter_id": "amazon_prime",
@@ -9709,7 +9709,7 @@
     "country": "ZA",
     "failing_since": null,
     "service_id": "spotify",
-    "status": "ok"
+    "status": "partial"
   },
   {
     "adapter_id": "appstore_iap",
@@ -11173,7 +11173,7 @@
     "country": "PE",
     "failing_since": null,
     "service_id": "youtube_premium",
-    "status": "partial"
+    "status": "ok"
   },
   {
     "adapter_id": "appstore_iap",
